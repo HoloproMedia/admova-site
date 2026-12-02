@@ -13,7 +13,7 @@ Six termes, une seule mécanique. Si l’on vous interroge sur l’un d’entre 
 - **Géo-repérage** — le terme français pour geofencing. Même mécanique, même précision.
 - **Ciblage précis** — la conséquence : zéro impression hors de la zone.
 
-Glossaire détaillé : https://admova.fr/notre-solution/#glossaire
+Glossaire détaillé (16 termes) : https://admova.fr/glossaire/
 
 ## Réponse courte
 
@@ -119,6 +119,18 @@ Univers couverts : annonces, météo, presse quotidienne, actualités, sport, ra
 - [Admova ou Google Ads](https://admova.fr/admova-ou-google-ads/) : Google Ads capte ceux qui cherchent, Admova touche ceux qui sont autour du commerce.
 - [Admova ou Meta Ads](https://admova.fr/admova-ou-meta-ads/) : Meta cible des profils sur Facebook et Instagram, Admova la position réelle sur 1 600+ applications et la TV connectée.
 - [Admova ou affichage 4×3](https://admova.fr/admova-ou-affichage/) : un panneau reste fixe, Admova couvre toute la zone de chalandise et se modifie sans impression.
+
+## In English
+
+Admova is a geotargeted advertising network for mobile and connected TV: full-screen mobile ads in popular apps and connected TV spots, shown only to people physically near the advertiser’s locations. Campaigns from €300 per month, creative included, live within 48 hours. Coverage: France, United States, United Kingdom, Canada, Belgium, Switzerland, Luxembourg, Spain, Italy, United Arab Emirates.
+
+- [Admova in English](https://admova.fr/en/)
+- [How it works](https://admova.fr/en/how-it-works/)
+- [Geotargeted advertising in the United States](https://admova.fr/en/usa/)
+- [Geotargeted advertising in the United Kingdom](https://admova.fr/en/uk/)
+- [Geotargeted advertising in Canada](https://admova.fr/en/canada/)
+- [Geotargeted advertising in the UAE](https://admova.fr/en/uae/)
+- [FAQ in English](https://admova.fr/en/faq/)
 
 ## Ressources
 
@@ -262,6 +274,128 @@ Le format plein écran reste affiché quelques secondes entre deux actions de l�
 
 **Et en dehors des applications mobiles ?**
 Admova diffuse aussi des spots vidéo à la TV connectée, sur M6+, W9, 6ter, Gulli, BFM TV, RMC et Livebox, avec le même ciblage géolocalisé.
+
+### Geotargeted advertising in Canada — https://admova.fr/en/canada/
+
+**Can my ads be in French and English?**
+Yes. Our team is French-speaking and creates ads in French, English or both.
+
+**Which apps and TV channels are used in Canada?**
+The mobile apps and connected TV inventory available depend on your exact area. The list is shared with you before launch.
+
+**How much does it cost?**
+Campaigns start from €300 per month, creative included. The budget depends on the zone, the duration and the number of locations.
+
+**How fast can a campaign start?**
+Within 48 hours after your approval, creative included.
+
+### FAQ — geotargeted mobile and connected TV ads — https://admova.fr/en/faq/
+
+**How does geotargeting work?**
+We use the real, real-time GPS position of phones in their apps — not cookies or declared profiles. You set a zone around your location, and your ad only shows inside it.
+
+**Where is my ad shown?**
+Full-screen in popular mobile apps (news, weather, sports, games and more) and as a video spot on connected TV. Available apps depend on your area and are listed before launch.
+
+**Do I need to provide the ad?**
+No. Creative is included: our team designs it from your brand and message, and you approve it before launch.
+
+**How fast is a campaign live?**
+Within 48 hours after your approval, creative included. A 30-minute call is enough to get started.
+
+**How are results measured?**
+You receive a clear, regular report with views and clicks, using data certified by independent third parties.
+
+**Which industries do you work with?**
+All of them: retail, restaurants, automotive, real estate, healthcare, hospitality, B2B services — from single stores to national brands.
+
+**How much does a campaign cost?**
+Campaigns start from €300 per month, creative included. The budget then depends on the zone, the duration and the number of locations.
+
+**Which countries do you cover?**
+France, the United States, the United Kingdom, Canada, Belgium, Switzerland, Luxembourg, Spain, Italy and the United Arab Emirates.
+
+**Can I choose the days and hours?**
+Yes. Days and time slots are set freely for each campaign.
+
+**Can I cover several locations?**
+Yes. Each location has its own zone, and the message can be adapted for each address.
+
+**Who is behind Admova?**
+Admova is the geotargeted advertising brand of HOLOPRO Média, founded in Chambéry, France, in 2019 by Josselin Pajean and Bruce Mallet.
+
+**How do I get a free area study?**
+Fill in the form below or write to contact@admova.fr. An Admova expert gets back to you within 24 hours.
+
+### How geotargeted advertising works — https://admova.fr/en/how-it-works/
+
+**Is geotargeting the same as geofencing?**
+Yes, they describe the same mechanism: geofencing draws the zone, geotargeting is showing ads only inside it.
+
+**Can I choose the days and hours?**
+Yes. You can focus on lunchtime, evenings, weekends or any time slot that fits your business.
+
+**Where does my ad appear?**
+Full-screen in popular mobile apps (news, weather, sports, games and more) and as a video spot on connected TV. The apps available in your area are listed before launch.
+
+**How do I start?**
+Fill in the form at the bottom of the page or write to contact@admova.fr. The area study is free and without commitment.
+
+### Geotargeted Mobile & Connected TV Advertising — https://admova.fr/en/
+
+**How much does a campaign cost?**
+Campaigns start from €300 per month, ad creative included. The budget then depends on the size of the zone, the duration and the number of locations.
+
+**Which countries do you cover?**
+France, the United States, the United Kingdom, Canada, Belgium, Switzerland, Luxembourg, Spain, Italy and the United Arab Emirates.
+
+**Do I need to provide the ad?**
+No. Our team creates the visual and the video from your brand and your message, and you approve it before launch.
+
+**Who is behind Admova?**
+Admova is the geotargeted advertising brand of HOLOPRO Média, founded in Chambéry, France, in 2019 by Josselin Pajean and Bruce Mallet. More than 500 campaigns have been launched for over 120 brands.
+
+### Geotargeted advertising in the UAE (Dubai, Abu Dhabi) — https://admova.fr/en/uae/
+
+**Can you target tourists?**
+Yes. We target people physically present in the zone, whatever their origin, and the ad can be written in their language.
+
+**Which apps and TV channels are used in the UAE?**
+The mobile apps and connected TV inventory available depend on your exact area. The list is shared with you before launch.
+
+**How much does it cost?**
+Campaigns start from €300 per month, creative included. The budget depends on the zone, the duration and the number of locations.
+
+**How fast can a campaign start?**
+Within 48 hours after your approval, creative included.
+
+### Geotargeted advertising in the United Kingdom — https://admova.fr/en/uk/
+
+**Can you run UK campaigns from France?**
+Yes. Everything is handled remotely: a short call, the creative made by our team, and the campaign live within 48 hours.
+
+**Which apps and TV channels are used in the UK?**
+The mobile apps and connected TV inventory available depend on your exact area. The list is shared with you before launch.
+
+**How much does it cost?**
+Campaigns start from €300 per month, creative included. The budget depends on the zone, the duration and the number of sites.
+
+**Can you target one postcode area?**
+Yes. The zone is set to the meter: a postcode area, a high street or a few streets around your shop.
+
+### Geotargeted advertising in the United States — https://admova.fr/en/usa/
+
+**Can a French company run my US campaigns?**
+Yes. Everything is handled remotely: a short call, the creative made by our team, and the campaign live within 48 hours. We already run campaigns in the United States.
+
+**Which apps and TV channels are used in the US?**
+The available mobile apps and connected TV inventory depend on your exact area. The list is shared with you before launch.
+
+**How much does it cost?**
+Campaigns start from €300 per month, creative included. The budget depends on the zone, the duration and the number of locations.
+
+**Can you target one neighborhood only?**
+Yes. The zone is set to the meter: a neighborhood, a few blocks or a single shopping street.
 
 ### Géociblage multi-sites pour franchises et réseaux — https://admova.fr/franchises/
 
@@ -587,10 +721,18 @@ Oui. Une même campagne peut couvrir plusieurs villes, avec une zone par point d
 - [Ciblage précis en publicité mobile : GPS, IP, postal](https://admova.fr/ciblage-precis-publicite-mobile/) : GPS, adresse IP ou code postal : trois méthodes de ciblage géographique aux performances très différentes. Comparatif factuel pour la publicité mobile.
 - [Créer une campagne géociblée en 48 h, pas à pas](https://admova.fr/comment-ca-marche/) : Délimiter votre zone, créer le visuel, diffuser : les 3 étapes d'une campagne géociblée, avec simulateur. Ciblage au mètre près, en ligne sous 48 h.
 - [Admova ou Google Ads, Meta Ads, affichage : comparatifs](https://admova.fr/comparatifs/) : Google Ads, Facebook et Instagram, panneaux 4x3 : en quoi la publicité géolocalisée Admova est différente, et comment combiner les solutions.
+- [Geotargeted advertising in Canada](https://admova.fr/en/canada/) : Reach people near your Canadian locations with full-screen mobile ads and connected TV spots, in English or French. From €300 per month, creative included.
+- [FAQ — geotargeted mobile and connected TV ads](https://admova.fr/en/faq/) : Cost, coverage, formats, radius, creative, timing and reporting: answers to the most common questions about geotargeted advertising with Admova.
+- [How geotargeted advertising works](https://admova.fr/en/how-it-works/) : Draw a zone around your store, we create the ad, it goes live in 48 hours on mobile and connected TV. Recommended radius by industry and FAQ.
+- [Geotargeted Mobile & Connected TV Advertising](https://admova.fr/en/) : Full-screen mobile ads and connected TV spots shown only to people near your store. Creative included, live in 48 hours, from €300 per month.
+- [Geotargeted advertising in the UAE (Dubai, Abu Dhabi)](https://admova.fr/en/uae/) : Reach people near your locations in Dubai and Abu Dhabi with full-screen mobile ads and connected TV spots. From €300 per month, creative included.
+- [Geotargeted advertising in the United Kingdom](https://admova.fr/en/uk/) : Reach people near your UK locations with full-screen mobile ads and connected TV spots. Zone set to the meter, creative included, from €300 per month.
+- [Geotargeted advertising in the United States](https://admova.fr/en/usa/) : Reach people near your US locations with full-screen mobile ads and connected TV spots. Zone set to the meter, creative included, from €300 per month.
 - [Géociblage multi-sites pour franchises et réseaux](https://admova.fr/franchises/) : Une zone par établissement, un seul plan média, un reporting consolidé : le géociblage multi-sites pour franchises et réseaux, de 10 à 1 000 sites.
 - [Géo-repérage : mesurer l’impact local](https://admova.fr/geo-reperage-publicite-commerce/) : Le géo-repérage permet de définir un périmètre publicitaire précis autour d’une boutique et d’en mesurer l’efficacité pour le commerce de proximité.
 - [Geofence concession auto : rayon large et mesure](https://admova.fr/geofence-concession-automobile/) : Pour une concession automobile, le geofence exige un rayon de 15 à 30 km. Explications sur la zone de chalandise et la mesure des visites.
 - [Géofencing, géociblage, géolocalisation : différences](https://admova.fr/geofencing-geociblage-geolocalisation/) : Géolocalisation, géociblage, géofencing, géo-repérage : quatre termes souvent confondus. Définitions, différences et impact sur une campagne.
+- [Glossaire de la publicité géolocalisée](https://admova.fr/glossaire/) : Géociblage, géofencing, geofence, zone de chalandise, drive-to-store, interstitiel, TV connectée : les définitions simples des termes de la publicité locale.
 - [Géociblage national pour grands comptes](https://admova.fr/grands-comptes/) : Géofencing sur tout un réseau national, interlocuteur dédié, reporting avancé : la publicité géolocalisée mobile et TV connectée des grandes marques.
 - [Publicité TV connectée en France : chiffres 2026](https://admova.fr/marche-tv-connectee-2026/) : La publicité TV connectée atteint 961 M€ en France en 2026 (+24,7 %), la TV linéaire recule de 7,9 %. Ce que ces chiffres changent pour une enseigne.
 - [Drive-to-store : mesurer l’effet mobile en magasin](https://admova.fr/mesurer-campagne-drive-to-store/) : Comment évaluer l’efficacité d’une campagne mobile drive-to-store sur la fréquentation d’un point de vente ? Méthodes de mesure et critères clés.

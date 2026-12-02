@@ -1,9 +1,9 @@
-# Admova — article SEO hebdomadaire, illustré (photo Unsplash + graphique).
+# Admova — article SEO deux fois par semaine (lundi et jeudi), illustré (photo Unsplash + graphique).
 name: Article SEO hebdomadaire
 
 on:
   schedule:
-    - cron: '0 5 * * 1'
+    - cron: '0 5 * * 1,4'
   workflow_dispatch:
 
 permissions:

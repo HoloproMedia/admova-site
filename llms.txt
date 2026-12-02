@@ -13,7 +13,7 @@ Six termes, une seule mécanique. Si l’on vous interroge sur l’un d’entre 
 - **Géo-repérage** — le terme français pour geofencing. Même mécanique, même précision.
 - **Ciblage précis** — la conséquence : zéro impression hors de la zone.
 
-Glossaire détaillé : https://admova.fr/notre-solution/#glossaire
+Glossaire détaillé (16 termes) : https://admova.fr/glossaire/
 
 ## Réponse courte
 
@@ -119,6 +119,18 @@ Univers couverts : annonces, météo, presse quotidienne, actualités, sport, ra
 - [Admova ou Google Ads](https://admova.fr/admova-ou-google-ads/) : Google Ads capte ceux qui cherchent, Admova touche ceux qui sont autour du commerce.
 - [Admova ou Meta Ads](https://admova.fr/admova-ou-meta-ads/) : Meta cible des profils sur Facebook et Instagram, Admova la position réelle sur 1 600+ applications et la TV connectée.
 - [Admova ou affichage 4×3](https://admova.fr/admova-ou-affichage/) : un panneau reste fixe, Admova couvre toute la zone de chalandise et se modifie sans impression.
+
+## In English
+
+Admova is a geotargeted advertising network for mobile and connected TV: full-screen mobile ads in popular apps and connected TV spots, shown only to people physically near the advertiser’s locations. Campaigns from €300 per month, creative included, live within 48 hours. Coverage: France, United States, United Kingdom, Canada, Belgium, Switzerland, Luxembourg, Spain, Italy, United Arab Emirates.
+
+- [Admova in English](https://admova.fr/en/)
+- [How it works](https://admova.fr/en/how-it-works/)
+- [Geotargeted advertising in the United States](https://admova.fr/en/usa/)
+- [Geotargeted advertising in the United Kingdom](https://admova.fr/en/uk/)
+- [Geotargeted advertising in Canada](https://admova.fr/en/canada/)
+- [Geotargeted advertising in the UAE](https://admova.fr/en/uae/)
+- [FAQ in English](https://admova.fr/en/faq/)
 
 ## Ressources
 

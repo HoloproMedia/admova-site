@@ -715,4 +715,108 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/admova-ou-affichage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/admova-ou-affichage/"/>
   </url>
+  <url>
+    <loc>https://admova.fr/glossaire/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/glossaire/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/glossaire/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/glossaire/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/glossaire/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/glossaire/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/glossaire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/glossaire/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/how-it-works/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/how-it-works/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/usa/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/usa/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/usa/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/usa/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/usa/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/usa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/usa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/usa/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/uk/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/uk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/uk/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/canada/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/canada/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/canada/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/canada/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/canada/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/canada/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/canada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/canada/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/uae/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/uae/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/uae/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/uae/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/uae/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/uae/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/uae/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/uae/"/>
+  </url>
+  <url>
+    <loc>https://admova.fr/en/faq/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/faq/"/>
+  </url>
 </urlset>
