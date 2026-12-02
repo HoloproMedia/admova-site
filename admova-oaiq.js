@@ -115,16 +115,17 @@
 
   function showBanner() {
     if (choice || document.getElementById('admova-consent')) return;
+    var EN = (document.documentElement.lang || '').indexOf('en') === 0;
     var b = document.createElement('div');
     b.id = 'admova-consent';
     b.setAttribute('role', 'dialog');
-    b.setAttribute('aria-label', 'Préférences de mesure publicitaire');
+    b.setAttribute('aria-label', EN ? 'Advertising measurement preferences' : 'Préférences de mesure publicitaire');
     b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:720px;margin:0 auto;background:#FDF5EE;border:1px solid #E8E4DC;border-radius:12px;box-shadow:0 12px 32px -8px rgba(20,20,19,.18);padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;font-family:Inter,ui-sans-serif,system-ui,sans-serif;color:#141413';
     b.innerHTML =
-      '<p style="margin:0;flex:1 1 320px;font-size:14px;line-height:1.6;color:#5A5A5A">Nous mesurons l’efficacité de nos publicités avec des traceurs. Vous pouvez accepter ou refuser. <a href="/confidentialite/" style="color:#B8480F;text-decoration:underline;text-underline-offset:3px">En savoir plus</a></p>' +
+      '<p style="margin:0;flex:1 1 320px;font-size:14px;line-height:1.6;color:#5A5A5A">' + (EN ? 'We measure the performance of our ads with trackers. You can accept or decline.' : 'Nous mesurons l’efficacité de nos publicités avec des traceurs. Vous pouvez accepter ou refuser.') + ' <a href="/confidentialite/" style="color:#B8480F;text-decoration:underline;text-underline-offset:3px">' + (EN ? 'Learn more' : 'En savoir plus') + '</a></p>' +
       '<div style="display:flex;gap:10px;flex:none">' +
-        '<button type="button" data-c="denied" style="font:inherit;font-size:14px;font-weight:600;padding:11px 18px;border-radius:8px;border:1px solid #141413;background:#fff;color:#141413;cursor:pointer">Refuser</button>' +
-        '<button type="button" data-c="granted" style="font:inherit;font-size:14px;font-weight:600;padding:11px 18px;border-radius:8px;border:1px solid #D85A1A;background:#D85A1A;color:#fff;cursor:pointer">Accepter</button>' +
+        '<button type="button" data-c="denied" style="font:inherit;font-size:14px;font-weight:600;padding:11px 18px;border-radius:8px;border:1px solid #141413;background:#fff;color:#141413;cursor:pointer">' + (EN ? 'Decline' : 'Refuser') + '</button>' +
+        '<button type="button" data-c="granted" style="font:inherit;font-size:14px;font-weight:600;padding:11px 18px;border-radius:8px;border:1px solid #D85A1A;background:#D85A1A;color:#fff;cursor:pointer">' + (EN ? 'Accept' : 'Accepter') + '</button>' +
       '</div>';
     b.addEventListener('click', function (e) {
       var v = e.target && e.target.getAttribute && e.target.getAttribute('data-c');
