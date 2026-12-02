@@ -1,0 +1,36 @@
+# Admova — prévient Bing (et donc ChatGPT, Copilot), Yandex, Seznam et Naver
+# à chaque mise en ligne : les pages ajoutées ou modifiées sont envoyées à IndexNow.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Attendre la mise en ligne Netlify
+        run: sleep 150
+      - name: Envoyer les pages modifiées à IndexNow
+        env:
+          KEY: d59c912e68c4ad814b37790083fb1617
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            FILES=$(git ls-files '*index.html')
+          else
+            FILES=$(git diff --name-only HEAD~1 HEAD -- '*.html' 'llms*.txt' 'sitemap.xml' || true)
+          fi
+          URLS=$(echo "$FILES" | grep -E 'index\.html$' | grep -v -E '^(404|scripts)/' \
+            | sed -E 's#index\.html$##; s#^#https://admova.fr/#' | sort -u)
+          if echo "$FILES" | grep -q -E 'llms|sitemap'; then URLS=$(printf '%s\nhttps://admova.fr/\n' "$URLS" | sort -u); fi
+          URLS=$(echo "$URLS" | grep -v '^$' || true)
+          if [ -z "$URLS" ]; then echo "Aucune page modifiée."; exit 0; fi
+          echo "$URLS"
+          JSON=$(echo "$URLS" | python3 -c 'import sys,json,os; u=[l.strip() for l in sys.stdin if l.strip()]; print(json.dumps({"host":"admova.fr","key":os.environ["KEY"],"keyLocation":"https://admova.fr/"+os.environ["KEY"]+".txt","urlList":u}))')
+          curl -sS -o /dev/null -w "IndexNow : HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" -d "$JSON"
