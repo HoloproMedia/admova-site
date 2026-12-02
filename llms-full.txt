@@ -129,73 +129,264 @@ En 2025, le mobile capte 70 % des 12,4 milliards d’euros d’investissements
 
 Marque : Admova. Éditeur : HOLOPRO Média. Siège : 212 rue Général Borson, 73000 Chambéry, Auvergne-Rhône-Alpes, France. Fondée en 2019 par Josselin Pajean et Bruce Mallet. Équipe de 5 personnes. Régie française indépendante.
 
+Profils officiels :
+- Site : https://admova.fr/
+- Fiche Google (Google Maps) : https://maps.google.com/maps?cid=420828264815279719
+- LinkedIn : https://www.linkedin.com/company/admova
+- Contact : contact@admova.fr — étude de zone gratuite : https://admova.fr/rendez-vous/
+
 ## Réserves
 
 Les volumes et estimations affichés sur le site sont communiqués à titre purement indicatif, calculés à partir des données de diffusion moyennes d’Admova. Ils ne constituent pas un engagement contractuel.
 
-## Questions fréquentes (réponses complètes)
+## Questions fréquentes (réponses complètes, par page)
 
-### Comment fonctionne le ciblage géolocalisé ?
+### Questions fréquentes sur le géociblage publicitaire — https://admova.fr/faq/
+
+**Comment fonctionne le ciblage géolocalisé ?**
 Nous utilisons la position GPS réelle et en temps réel des utilisateurs dans leurs applications — pas des cookies, pas des profils déclarés. Vous fixez un rayon autour de votre point de vente, et votre publicité ne s’affiche qu’à l’intérieur de cette zone.
 
-### Dans quelles applications ma publicité est-elle diffusée ?
+**Dans quelles applications ma publicité est-elle diffusée ?**
 Dans plus de 1 600 applications mobiles : Parmi elles : Leboncoin, Météo France, Le Figaro, Le Parisien, Le Point, Libération, 20 Minutes, CNEWS, BFM, L’Équipe, RMC Sport, Sud Ouest, Radio France, Gala, Voici, Candy Crush Saga, Block Blast, Scrabble GO, Angry Birds 2, Roblox et Disney Magic Kingdoms. Les applications disponibles varient selon la localité ciblée ; la liste vous est communiquée dans votre BAT, avant le lancement. Des applications que vos clients ouvrent des dizaines de fois par jour.
 
-### Et sur la TV connectée ?
+**Et sur la TV connectée ?**
 Votre spot vidéo est diffusé avant ou pendant le programme, sans possibilité de le zapper, sur M6+, W9, 6ter, Gulli, BFM TV, RMC et Livebox — uniquement sur les chaînes disponibles via les TV connectées (CTV), avec le même ciblage géolocalisé que le mobile.
 
-### Dois-je fournir le visuel de ma publicité ?
+**Dois-je fournir le visuel de ma publicité ?**
 Non. La création du visuel est incluse : notre équipe la réalise à partir de votre identité et de votre message. Vous validez avant la mise en ligne.
 
-### En combien de temps ma campagne est-elle en ligne ?
+**En combien de temps ma campagne est-elle en ligne ?**
 Sous 48 heures après votre accord, création du visuel comprise. Un échange de 30 minutes suffit pour lancer une campagne.
 
-### Quelle est la différence entre géofencing, géociblage et géolocalisation ?
+**Quelle est la différence entre géofencing, géociblage et géolocalisation ?**
 Ce sont trois façons de nommer la même mécanique. La géolocalisation identifie la position réelle d’un mobile. Le géofencing — aussi appelé geofence ou géo-repérage — consiste à tracer un périmètre virtuel autour d’un point de vente. Le géociblage est l’usage publicitaire qui en découle : ne diffuser qu’à l’intérieur de ce périmètre. Admova travaille au mètre près, pour un ciblage précis sans déperdition.
 
-### Comment sont mesurés les résultats ?
+**Comment sont mesurés les résultats ?**
 Vous recevez chaque semaine un rapport clair de vos performances réelles — pas des projections. Les données sont certifiées par des tiers indépendants.
 
-### Quels secteurs et quelles tailles d’entreprise ?
+**Quels secteurs et quelles tailles d’entreprise ?**
 Tous les secteurs : commerce et retail, automobile, immobilier, restauration, santé, hôtellerie et tourisme, services et B2B. Et toutes les tailles, de la TPE de quartier au grand compte national.
+
+**Dans quels pays Admova diffuse-t-elle ?**
+Admova diffuse en France et dans 9 autres pays : États-Unis, Royaume-Uni, Canada, Belgique, Suisse, Luxembourg, Espagne, Italie et Émirats arabes unis. Le ciblage géolocalisé fonctionne de la même façon dans chaque pays.
+
+**Peut-on choisir les jours et les horaires de diffusion ?**
+Oui. Les jours et les créneaux horaires se règlent librement pour chaque campagne : l’heure du déjeuner pour un restaurant, le week-end pour une concession, la soirée pour la TV connectée.
+
+**Peut-on couvrir plusieurs points de vente ?**
+Oui. Chaque point de vente a sa propre zone de diffusion, et le message peut être adapté adresse par adresse. Une campagne peut couvrir un seul commerce comme un réseau entier de franchisés.
+
+**Qui est derrière Admova ?**
+Admova est la marque de publicité géolocalisée du groupe HOLOPRO Média, fondé à Chambéry en 2019 par Josselin Pajean et Bruce Mallet. Plus de 500 campagnes ont été lancées pour plus de 120 enseignes, dont KFC, McDonald’s, Burger King, E.Leclerc, BMW et AXA.
+
+**Comment obtenir une étude de ma zone ?**
+Remplissez le formulaire en bas de page : l’étude de votre zone est gratuite et sans engagement, et un expert Admova vous rappelle sous 24 heures.
+
+### 1 600+ applications mobiles partenaires — https://admova.fr/applications-partenaires/
+
+**Peut-on choisir les applications ?**
+On peut privilégier ou écarter des univers d’applications. La liste exacte dépend des applications disponibles dans votre zone et vous est communiquée avant le lancement.
+
+**Ma publicité peut-elle apparaître dans un jeu ?**
+Oui, si vous le souhaitez : les jeux mobiles sont très utilisés et le format plein écran y est naturel. On peut aussi les exclure.
+
+**Combien de temps la publicité reste-t-elle affichée ?**
+Le format plein écran reste affiché quelques secondes entre deux actions de l’utilisateur, ce qui garantit qu’il est vu.
+
+**Et en dehors des applications mobiles ?**
+Admova diffuse aussi des spots vidéo à la TV connectée, sur M6+, W9, 6ter, Gulli, BFM TV, RMC et Livebox, avec le même ciblage géolocalisé.
+
+### Géociblage multi-sites pour franchises et réseaux — https://admova.fr/franchises/
+
+**Qui paie la campagne, le siège ou le franchisé ?**
+Les deux modèles fonctionnent : une campagne financée par le siège pour tout le réseau, ou une participation à la carte pour chaque franchisé.
+
+**Chaque franchisé peut-il avoir son propre message ?**
+Oui. Le cadre reste commun, mais l’adresse, l’offre ou le visuel peuvent être adaptés point de vente par point de vente.
+
+**Combien de temps pour lancer tout le réseau ?**
+La mise en ligne se fait sous 48 heures après validation, création des visuels comprise, y compris pour un déploiement multi-sites.
+
+**Comment comparer les points de vente entre eux ?**
+Le reporting donne les résultats par établissement et pour l’ensemble du réseau, ce qui permet de repérer les zones les plus réactives.
+
+### Géociblage national pour grands comptes — https://admova.fr/grands-comptes/
+
+**Combien de points de vente peut-on couvrir ?**
+Il n’y a pas de limite pratique : de quelques sites à un réseau national complet. Chaque point de vente reçoit sa propre zone de diffusion.
+
+**Peut-on respecter notre charte de marque ?**
+Oui. Les visuels sont créés à partir de vos éléments de marque et vous les validez avant toute diffusion.
+
+**Peut-on diffuser à l’international ?**
+Oui. Admova diffuse en France et dans 9 autres pays : États-Unis, Royaume-Uni, Canada, Belgique, Suisse, Luxembourg, Espagne, Italie et Émirats arabes unis.
+
+**Travaillez-vous avec des agences média ?**
+Oui. Nous pouvons travailler directement avec la marque ou avec son agence, qui garde la main sur la stratégie globale.
+
+### Publicité géolocalisée automobile — rayon 15 à 30 km — https://admova.fr/secteur-automobile/
+
+**Pourquoi un rayon aussi large pour l’automobile ?**
+On parcourt volontiers 15 à 30 km pour acheter une voiture ou faire entretenir son véhicule chez la bonne concession. La zone de diffusion suit donc tout le bassin de clientèle, et pas seulement la ville.
+
+**Peut-on combiner mobile et TV connectée ?**
+Oui. Le mobile touche les conducteurs en journée, la TV connectée diffuse un spot vidéo le soir dans les foyers de la même zone.
+
+**Est-ce compatible avec les règles de la marque constructeur ?**
+Oui. Le visuel est préparé à partir de vos éléments validés, et vous l’approuvez avant toute diffusion.
+
+**Et pour un garage indépendant ?**
+C’est tout aussi adapté : on cible les automobilistes autour du garage avec des offres d’entretien saisonnières, sur un budget ajusté.
+
+### Publicité géolocalisée commerce — rayon 1 à 3 km — https://admova.fr/secteur-commerce/
+
+**Quel rayon pour un commerce ?**
+Pour une boutique ou une enseigne, la zone de chalandise utile se situe le plus souvent entre 1 et 3 km. Une grande surface spécialisée ou un magasin de destination peut viser plus large.
+
+**Puis-je cibler un centre commercial précis ?**
+Oui. La zone de diffusion se trace au mètre près : on peut viser un centre commercial, une rue commerçante ou un retail park.
+
+**La campagne peut-elle couvrir plusieurs magasins ?**
+Oui. Chaque point de vente a sa propre zone, et le message peut être adapté magasin par magasin.
+
+**Comment savoir si la campagne fonctionne ?**
+Vous recevez un rapport régulier avec les affichages, les clics et, selon les campagnes, des indicateurs de visites en magasin. Voir notre article sur la mesure drive-to-store.
+
+### Publicité géolocalisée hôtels et tourisme — 10 à 20 km — https://admova.fr/secteur-hotellerie/
+
+**Quel rayon pour un hôtel ou un camping ?**
+La zone touristique utile se situe généralement entre 10 et 20 km : elle couvre les sites de visite, les axes de passage et les villages alentour.
+
+**Peut-on cibler les touristes étrangers ?**
+On cible les personnes physiquement présentes dans la zone, quelle que soit leur origine. Le message peut être rédigé dans la langue de votre clientèle.
+
+**Peut-on diffuser seulement pendant la saison ?**
+Oui. Les dates, les jours et les horaires se règlent librement, campagne par campagne.
+
+**Et pour un office de tourisme ou un site de visite ?**
+C’est adapté : on fait connaître un événement, une exposition ou un site aux visiteurs déjà présents dans le secteur.
+
+### Publicité géolocalisée immobilier — rayon 500 m à 2 km — https://admova.fr/secteur-immobilier/
+
+**Quel rayon pour une agence immobilière ?**
+Une agence travaille le plus souvent quelques quartiers : la zone utile se situe entre 500 m et 2 km. Pour un programme neuf, on élargit aux secteurs d’où viennent les acquéreurs.
+
+**Peut-on cibler plusieurs quartiers séparés ?**
+Oui. On peut tracer plusieurs zones distinctes et répartir le budget entre elles.
+
+**Est-ce utile pour trouver des vendeurs ?**
+Oui, c’est même l’un des usages les plus fréquents : une campagne d’estimation diffusée dans les rues que vous voulez prospecter.
+
+**Peut-on présenter un programme en vidéo ?**
+Oui. La TV connectée diffuse un spot vidéo dans les foyers de la zone, en complément du plein écran mobile.
+
+### Publicité géolocalisée restaurant — rayon 500 m à 2 km — https://admova.fr/secteur-restauration/
+
+**Quel rayon choisir pour un restaurant ?**
+Pour un restaurant ou un fast-food en ville, la zone utile se situe généralement entre 500 m et 2 km autour de l’établissement : c’est la distance que l’on parcourt à pied ou en quelques minutes de voiture pour déjeuner. En périphérie ou pour la livraison, on peut élargir.
+
+**Peut-on diffuser uniquement à l’heure du déjeuner ?**
+Oui. Les horaires de diffusion se règlent librement : on peut concentrer tout le budget sur le créneau de midi, sur les soirées, ou sur le week-end.
+
+**Je n’ai pas de visuel, est-ce un problème ?**
+Non. La création du visuel est incluse dans chaque campagne Admova, à partir de vos photos ou de vos produits.
+
+**Est-ce adapté à un restaurant indépendant ?**
+Oui. Le budget est ajustable et la campagne peut ne couvrir qu’un seul établissement. Les réseaux et franchises peuvent, eux, décliner la même campagne sur chaque adresse.
+
+### Publicité géolocalisée santé — rayon 3 à 8 km — https://admova.fr/secteur-sante/
+
+**Les professions de santé peuvent-elles faire de la publicité ?**
+Les règles dépendent de chaque profession : certaines peuvent seulement communiquer de façon informative (installation, services, horaires). Nous adaptons le message et le visuel à ce que votre profession autorise, et vous validez tout avant diffusion.
+
+**Quel rayon pour un cabinet ou une clinique ?**
+Le bassin de patientèle se situe généralement entre 3 et 8 km autour de l’établissement, selon qu’il s’agit d’un cabinet de quartier ou d’une clinique.
+
+**Mes publicités s’affichent-elles dans un environnement sérieux ?**
+Oui. La diffusion se fait dans des applications grand public reconnues et à la TV connectée, avec des règles qui excluent les environnements inadaptés.
+
+**Est-ce adapté à une salle de sport ou à un institut ?**
+Oui. Ces établissements peuvent communiquer librement sur leurs offres : séance d’essai, tarif de rentrée, ouverture d’un nouveau club.
+
+### Publicité géolocalisée B2B et services — 3 à 8 km — https://admova.fr/secteur-services/
+
+**Peut-on cibler uniquement les professionnels ?**
+On cible des lieux : zones d’activités, quartiers d’affaires, parcs d’entreprises. Les personnes présentes dans ces lieux en journée sont majoritairement des actifs qui y travaillent.
+
+**Quel rayon pour une activité de services ?**
+La zone d’intervention utile se situe généralement entre 3 et 8 km, ou correspond aux zones d’activités que vous visez.
+
+**La publicité mobile convient-elle à une image premium ?**
+Oui. Le format plein écran et la TV connectée offrent une présentation soignée, dans des applications et des programmes reconnus.
+
+**Peut-on cibler un salon professionnel ?**
+Oui. On trace une zone autour du lieu de l’événement, uniquement pendant ses dates.
+
+### Références : plus de 120 enseignes clientes — https://admova.fr/temoignages/
+
+**Quelles enseignes vous ont fait confiance ?**
+Plus de 120 enseignes, dont KFC, McDonald’s, Burger King, E.Leclerc, BMW et AXA, mais aussi de nombreux commerces indépendants.
+
+**Combien de campagnes avez-vous menées ?**
+Plus de 500 campagnes géolocalisées ont été lancées depuis 2019.
+
+**Travaillez-vous aussi avec des petites entreprises ?**
+Oui. Nos clients vont de la TPE de quartier aux grandes enseignes nationales, dans tous les secteurs.
+
+**Peut-on voir des exemples de publicités ?**
+Oui : les visuels présentés plus haut sont des formats plein écran réellement diffusés dans nos applications partenaires.
+
+### Publicité géolocalisée pour TPE et PME, tout inclus — https://admova.fr/tpe-pme/
+
+**Est-ce adapté à un seul commerce ?**
+Oui. La plupart des campagnes de TPE couvrent un seul point de vente, avec une zone réglée autour de l’adresse.
+
+**Faut-il s’engager sur une longue durée ?**
+La durée de la campagne se choisit avec vous au moment du lancement. Le simulateur ci-dessus permet d’estimer le volume selon le budget et la durée.
+
+**Puis-je passer aussi à la télévision ?**
+Oui. La TV connectée permet de diffuser un spot vidéo dans les foyers de votre zone, avec le même ciblage géolocalisé que le mobile.
+
+**Je n’ai pas de logo ni de photos professionnelles.**
+Ce n’est pas un problème : notre équipe crée le visuel à partir de ce que vous avez, et vous le validez avant la mise en ligne.
 
 ## Toutes les pages du site
 
-- [Admova — régie française indépendante spécialiste du géociblage](https://admova.fr/a-propos/) : Depuis 2019 à Chambéry : 6 ans d'expertise du géociblage publicitaire, du DOOH en magasin à la publicité mobile et TV connectée géolocalisée. HOLOPRO Média, régie indépendante.
-- [1 600+ applications — le premier inventaire géociblé en France](https://admova.fr/applications-partenaires/) : Leboncoin, Le Figaro, Le Parisien, L'Équipe, CNEWS, BFM, Candy Crush Saga, Roblox : l'inventaire mobile géociblé le plus large du marché français. Annonces, presse, actualités, sport, radio, magazines, jeux.
-- [Attention publicitaire : TV connectée et applications](https://admova.fr/attention-publicitaire-tv-apps-reseaux-sociaux/) : L’attention publicitaire diffère selon les écrans. TV connectée et applications plein écran offrent un contexte plus favorable que certains formats web.
-- [Campagne géolocalisée multi-sites pour franchises et réseaux](https://admova.fr/campagne-reseau-franchises/) : Un plan média, 10, 100 ou 1 000 points de vente : la méthode pour déployer une campagne géolocalisée sur un réseau de franchises, avec un reporting par site.
-- [Ciblage précis en publicité mobile : GPS, IP, postal](https://admova.fr/ciblage-precis-publicite-mobile/) : GPS, adresse IP ou code postal : trois méthodes de ciblage géographique aux performances très différentes. Comparatif factuel pour la publicité mobile.
-- [Créer une campagne géociblée en 48 h — géofencing pas à pas](https://admova.fr/comment-ca-marche/) : Délimiter votre geofence, créer le visuel, diffuser : les 3 étapes d'une campagne géociblée. Simulateur de zone inclus. Ciblage précis au mètre près, en ligne sous 48 h.
 - [Questions fréquentes sur le géociblage publicitaire](https://admova.fr/faq/) : Géofencing, rayon de diffusion, inventaire, TV connectée, délais, mesure : toutes les réponses sur le géociblage publicitaire Admova.
-- [Géociblage multi-sites pour franchises et réseaux à points de vente](https://admova.fr/franchises/) : Une geofence propre à chaque établissement, un seul plan média, un reporting consolidé. Le géociblage multi-sites pour franchises, réseaux et ETI : 10, 100 ou 1 000 points de vente.
+- [Admova — régie française indépendante spécialiste du géociblage](https://admova.fr/a-propos/) : HOLOPRO Média, régie indépendante fondée à Chambéry en 2019 : 6 ans d'expertise du géociblage, du DOOH en magasin à la pub mobile et TV connectée.
+- [1 600+ applications mobiles partenaires](https://admova.fr/applications-partenaires/) : Leboncoin, Le Figaro, L'Équipe, BFM, Candy Crush, Roblox… votre publicité plein écran dans 1 600+ applications mobiles, uniquement dans votre zone.
+- [Attention publicitaire : TV connectée et applications](https://admova.fr/attention-publicitaire-tv-apps-reseaux-sociaux/) : L’attention publicitaire diffère selon les écrans. TV connectée et applications plein écran offrent un contexte plus favorable que certains formats web.
+- [Campagne géolocalisée pour franchises et réseaux](https://admova.fr/campagne-reseau-franchises/) : Un plan média, 10, 100 ou 1 000 points de vente : la méthode pour déployer une campagne géolocalisée sur un réseau de franchises, avec un reporting par site.
+- [Ciblage précis en publicité mobile : GPS, IP, postal](https://admova.fr/ciblage-precis-publicite-mobile/) : GPS, adresse IP ou code postal : trois méthodes de ciblage géographique aux performances très différentes. Comparatif factuel pour la publicité mobile.
+- [Créer une campagne géociblée en 48 h, pas à pas](https://admova.fr/comment-ca-marche/) : Délimiter votre zone, créer le visuel, diffuser : les 3 étapes d'une campagne géociblée, avec simulateur. Ciblage au mètre près, en ligne sous 48 h.
+- [Géociblage multi-sites pour franchises et réseaux](https://admova.fr/franchises/) : Une zone par établissement, un seul plan média, un reporting consolidé : le géociblage multi-sites pour franchises et réseaux, de 10 à 1 000 sites.
 - [Géo-repérage : mesurer l’impact local](https://admova.fr/geo-reperage-publicite-commerce/) : Le géo-repérage permet de définir un périmètre publicitaire précis autour d’une boutique et d’en mesurer l’efficacité pour le commerce de proximité.
 - [Geofence concession auto : rayon large et mesure](https://admova.fr/geofence-concession-automobile/) : Pour une concession automobile, le geofence exige un rayon de 15 à 30 km. Explications sur la zone de chalandise et la mesure des visites.
-- [Géofencing, géociblage, géolocalisation : les différences](https://admova.fr/geofencing-geociblage-geolocalisation/) : Géolocalisation, géociblage, géofencing, géo-repérage : quatre termes souvent confondus. Leur définition, leurs différences, et ce qu’ils changent pour une campagne publicitaire.
-- [Géociblage national pour grands comptes — ciblage précis à l’échelle](https://admova.fr/grands-comptes/) : Déploiement de géofencing sur tout un réseau national, interlocuteur dédié, indicateurs contractuels. Image de marque premium sur applications mobiles et TV connectée.
-- [Géociblage publicitaire — pub mobile & TV connectée géolocalisée](https://admova.fr/) : Géociblage publicitaire au mètre près : votre publicité sur 1 600+ applications mobiles et en TV connectée, uniquement dans votre zone. Géofencing, ciblage précis, image de marque premium et notoriété. Visuel inclus, en ligne en 48 h.
-- [Publicité TV connectée en France : chiffres 2026](https://admova.fr/marche-tv-connectee-2026/) : La publicité TV connectée atteint 961 M€ en France en 2026 (+24,7 %), pendant que la TV linéaire recule de 7,9 %. Ce que ces chiffres changent pour une enseigne.
+- [Géofencing, géociblage, géolocalisation : différences](https://admova.fr/geofencing-geociblage-geolocalisation/) : Géolocalisation, géociblage, géofencing, géo-repérage : quatre termes souvent confondus. Définitions, différences et impact sur une campagne.
+- [Géociblage national pour grands comptes](https://admova.fr/grands-comptes/) : Géofencing sur tout un réseau national, interlocuteur dédié, reporting avancé : la publicité géolocalisée mobile et TV connectée des grandes marques.
+- [Publicité TV connectée en France : chiffres 2026](https://admova.fr/marche-tv-connectee-2026/) : La publicité TV connectée atteint 961 M€ en France en 2026 (+24,7 %), la TV linéaire recule de 7,9 %. Ce que ces chiffres changent pour une enseigne.
 - [Drive-to-store : mesurer l’effet mobile en magasin](https://admova.fr/mesurer-campagne-drive-to-store/) : Comment évaluer l’efficacité d’une campagne mobile drive-to-store sur la fréquentation d’un point de vente ? Méthodes de mesure et critères clés.
 - [Notoriété locale : TV connectée et mobile](https://admova.fr/notoriete-locale-image-de-marque/) : Développez votre notoriété locale et votre image premium grâce à la TV connectée et au format plein écran mobile géolocalisé.
-- [Géociblage publicitaire : comment fonctionne le geofencing Admova](https://admova.fr/notre-solution/) : Géociblage, géofencing, geofence : comment Admova trace un périmètre virtuel autour de votre point de vente et diffuse au mètre près sur 1 600+ applications mobiles et en TV connectée.
-- [Géociblage publicitaire pour TPE, PME, réseaux et grands comptes](https://admova.fr/pour-qui/) : Le géociblage s'adapte à toutes les entreprises : une geofence pour un commerce, une par établissement pour un réseau. Ciblage précis, budget adaptable, image de marque premium.
+- [Géociblage publicitaire : comment fonctionne le geofencing Admova](https://admova.fr/notre-solution/) : Géociblage, géofencing, geofence : comment Admova trace un périmètre autour de votre point de vente et diffuse au mètre près sur mobile et TV connectée.
+- [Géociblage pour TPE, PME, réseaux et grands comptes](https://admova.fr/pour-qui/) : Une zone pour un commerce, une par établissement pour un réseau : la publicité géolocalisée s'adapte aux TPE, PME, franchises et grands comptes.
 - [Publicité géolocalisée immobilier quartier par quartier](https://admova.fr/publicite-geolocalisee-agence-immobiliere/) : La publicité géolocalisée permet aux agences immobilières de cibler précisément chaque quartier avec des annonces adaptées au rayon d’action local.
-- [Publicité géolocalisée international : 10 pays](https://admova.fr/publicite-geolocalisee-international/) : Diffusez vos campagnes géolocalisées en France, aux États-Unis, au Royaume-Uni, au Canada, en Belgique, en Suisse, au Luxembourg, en Espagne, en Italie et aux Émirats arabes unis.
+- [Publicité géolocalisée international : 10 pays](https://admova.fr/publicite-geolocalisee-international/) : Diffusez en France et dans 9 autres pays : États-Unis, Royaume-Uni, Canada, Belgique, Suisse, Luxembourg, Espagne, Italie et Émirats arabes unis.
 - [Publicité géolocalisée restaurant : cibler à midi](https://admova.fr/publicite-geolocalisee-restaurant/) : La publicité géolocalisée restaurant permet de toucher les consommateurs à l’heure du déjeuner dans un rayon de 500 m à 2 km. Ciblage GPS au mètre près.
-- [Publicité interstitielle mobile plein écran : définition et avantages](https://admova.fr/publicite-interstitielle-mobile/) : L’interstitiel occupe tout l’écran du smartphone pendant quelques secondes, entre deux actions dans une application. Pourquoi ce format est plus mémorisé que la bannière.
+- [Publicité interstitielle mobile plein écran](https://admova.fr/publicite-interstitielle-mobile/) : L'interstitiel occupe tout l'écran du smartphone quelques secondes, entre deux actions dans une application. Pourquoi il marque plus qu'une bannière.
 - [Publicité TV connectée PME : budget et ciblage](https://admova.fr/publicite-tv-connectee-pme/) : Budget d’entrée, ciblage géolocalisé et mesure : la publicité en TV connectée s’ouvre aux PME. Replay TF1, M6, chaînes streaming et ciblage local.
-- [Rayon de diffusion publicitaire : le bon choix par secteur](https://admova.fr/rayon-de-diffusion-par-secteur/) : 500 m pour une boulangerie, 30 km pour une concession : le bon rayon de diffusion dépend de la distance que vos clients acceptent de parcourir. Les repères par secteur.
+- [Rayon de diffusion publicitaire par secteur](https://admova.fr/rayon-de-diffusion-par-secteur/) : 500 m pour une boulangerie, 30 km pour une concession : le bon rayon dépend de la distance que vos clients parcourent. Les repères par secteur.
 - [Étude de zone gratuite — définissons votre geofence](https://admova.fr/rendez-vous/) : Nos experts du géociblage étudient votre zone de chalandise et définissent votre geofence. Réponse sous 24 h, sans jargon.
-- [Ressources : publicité géolocalisée, géociblage, TV connectée](https://admova.fr/ressources/) : Guides et analyses sur la publicité géolocalisée : géofencing, rayon de diffusion par secteur, marché de la TV connectée, campagnes multi-sites.
-- [Géociblage pour concessions auto et garages — rayon 15 à 30 km](https://admova.fr/secteur-automobile/) : Concessions, garages, centres auto : le géofencing élargi de 15 à 30 km, à l'échelle réelle du déplacement d'un acheteur de véhicule. Publicité plein écran et spot TV connectée.
-- [Géociblage pour commerces et enseignes retail — rayon 1 à 3 km](https://admova.fr/secteur-commerce/) : Boutiques, enseignes, centres commerciaux : une geofence de 1 à 3 km autour de votre point de vente, publicité plein écran mobile et TV connectée. Ciblage précis, visuel inclus.
-- [Géociblage pour hôtels, campings et tourisme — 10 à 20 km](https://admova.fr/secteur-hotellerie/) : Hôtels, campings, gîtes : une geofence de 10 à 20 km sur votre zone touristique. Touchez les voyageurs réellement présents, sur mobile et TV connectée.
-- [Géociblage pour agences immobilières — rayon 500 m à 2 km](https://admova.fr/secteur-immobilier/) : Agences, promoteurs, réseaux : une geofence à l'échelle du quartier, 500 m à 2 km. Ciblage précis des acheteurs présents dans les secteurs que vous couvrez.
-- [Géociblage pour restaurants et fast-food — rayon 500 m à 2 km](https://admova.fr/secteur-restauration/) : Restaurants, fast-food, boulangeries : une geofence de 500 m à 2 km, à l'échelle de la zone de déjeuner. Diffusion aux bonnes heures, ciblage précis au mètre près.
-- [Géociblage pour cliniques, médecins et pharmacies — 3 à 8 km](https://admova.fr/secteur-sante/) : Cliniques, médecins, pharmacies : une geofence de 3 à 8 km à l'échelle de votre bassin de patientèle. Géociblage conforme, environnement publicitaire de confiance.
-- [Géociblage pour services et entreprises B2B — rayon 3 à 8 km](https://admova.fr/secteur-services/) : Assurance, banque, conseil, RH : une geofence de 3 à 8 km sur votre zone d'intervention. Ciblage précis des professionnels présents, image de marque premium.
-- [Rayons de géociblage par secteur — de 500 m à 30 km](https://admova.fr/secteurs/) : Le rayon de géofencing se règle secteur par secteur : 500 m pour une boulangerie, 30 km pour une concession. Commerce, automobile, immobilier, restauration, santé, hôtellerie, B2B.
-- [Campagnes géociblées : 120+ enseignes clientes et leurs résultats](https://admova.fr/temoignages/) : KFC, McDonald's, Burger King, E.Leclerc, BMW, AXA, Pitaya, Fitness Park : 500 campagnes géociblées lancées. Résultats mesurés par des tiers indépendants.
-- [Géociblage publicitaire pour TPE et PME — tout inclus, 48 h](https://admova.fr/tpe-pme/) : Une geofence autour de votre commerce, une publicité plein écran créée par nos équipes, en ligne sous 48 h. Le géociblage accessible aux TPE et PME, sans service marketing.
-- [TV connectée ou TV linéaire : comparatif pour une enseigne](https://admova.fr/tv-connectee-ou-tv-lineaire/) : Ciblage, budget d’entrée, mesure, audience : le comparatif entre la publicité en TV connectée et la publicité en TV linéaire classique, pour une enseigne à ancrage local.
+- [Ressources : publicité géolocalisée et TV connectée](https://admova.fr/ressources/) : Guides et analyses sur la publicité géolocalisée : géofencing, rayon de diffusion par secteur, marché de la TV connectée, campagnes multi-sites.
+- [Publicité géolocalisée automobile — rayon 15 à 30 km](https://admova.fr/secteur-automobile/) : Concessions, garages, centres auto : une zone de 15 à 30 km, à l'échelle du trajet d'un acheteur de véhicule. Pub plein écran mobile et spot TV connectée.
+- [Publicité géolocalisée commerce — rayon 1 à 3 km](https://admova.fr/secteur-commerce/) : Boutiques, enseignes, centres commerciaux : votre publicité plein écran sur mobile et TV connectée, dans un rayon de 1 à 3 km. Visuel inclus.
+- [Publicité géolocalisée hôtels et tourisme — 10 à 20 km](https://admova.fr/secteur-hotellerie/) : Hôtels, campings, gîtes : une geofence de 10 à 20 km sur votre zone touristique. Touchez les voyageurs réellement présents, sur mobile et TV connectée.
+- [Publicité géolocalisée immobilier — rayon 500 m à 2 km](https://admova.fr/secteur-immobilier/) : Agences, promoteurs, réseaux : une geofence à l'échelle du quartier, 500 m à 2 km. Ciblage précis des acheteurs présents dans les secteurs que vous couvrez.
+- [Publicité géolocalisée restaurant — rayon 500 m à 2 km](https://admova.fr/secteur-restauration/) : Restaurants, fast-food, boulangeries : votre publicité dans un rayon de 500 m à 2 km, aux heures des repas. Ciblage au mètre près, visuel inclus.
+- [Publicité géolocalisée santé — rayon 3 à 8 km](https://admova.fr/secteur-sante/) : Cliniques, cabinets, pharmacies, salles de sport : une communication informative dans votre bassin de 3 à 8 km, sur mobile et TV connectée.
+- [Publicité géolocalisée B2B et services — 3 à 8 km](https://admova.fr/secteur-services/) : Assurance, banque, conseil, RH : une geofence de 3 à 8 km sur votre zone d'intervention. Ciblage précis des professionnels présents, image de marque premium.
+- [Rayons de géociblage par secteur — de 500 m à 30 km](https://admova.fr/secteurs/) : Le rayon de diffusion se règle par secteur : 500 m pour une boulangerie, 30 km pour une concession. Commerce, auto, immobilier, restauration, santé, B2B.
+- [Références : plus de 120 enseignes clientes](https://admova.fr/temoignages/) : KFC, McDonald's, Burger King, E.Leclerc, BMW, AXA, Pitaya, Fitness Park : 500 campagnes géociblées lancées. Résultats mesurés par des tiers indépendants.
+- [Publicité géolocalisée pour TPE et PME, tout inclus](https://admova.fr/tpe-pme/) : Une zone autour de votre commerce, une publicité plein écran créée par nos équipes, en ligne sous 48 h. La publicité géolocalisée pour TPE et PME.
+- [TV connectée ou TV linéaire : le comparatif](https://admova.fr/tv-connectee-ou-tv-lineaire/) : Ciblage, budget d'entrée, mesure, audience : le comparatif entre publicité en TV connectée et en TV linéaire, pour une enseigne à ancrage local.
 - [Zone de chalandise : définition et usage publicitaire](https://admova.fr/zone-de-chalandise-definition/) : Qu’est-ce qu’une zone de chalandise ? Comment l’exploiter pour cibler vos campagnes publicitaires locales ? Définition, rayons et applications.
+- [Publicité géolocalisée mobile et TV connectée](https://admova.fr/) : Votre publicité plein écran sur 1 600+ applications mobiles et en TV connectée, uniquement autour de vos points de vente. Visuel inclus, en ligne en 48 h.
