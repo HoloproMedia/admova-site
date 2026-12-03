@@ -1,0 +1,25 @@
+/* Glassmorphism Admova */
+/* 1. Fond : halos orange et pêche très doux, fixes, pour que le verre ait quelque chose à flouter */
+body { background:#FFFAF6 !important; }
+body::before { content:""; position:fixed; inset:-20vmax; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(38vmax 38vmax at 12% 18%, rgba(216,90,26,.30), transparent 60%),
+    radial-gradient(34vmax 34vmax at 88% 30%, rgba(253,190,150,.70), transparent 62%),
+    radial-gradient(40vmax 40vmax at 70% 92%, rgba(216,90,26,.24), transparent 60%),
+    radial-gradient(30vmax 30vmax at 18% 85%, rgba(255,205,170,.75), transparent 60%); }
+div[style*="min-height:100vh"], div[style*="min-height: 100vh"], section[style*="rgb(245, 246, 247)"], div[style*="rgb(245, 246, 247)"], div[style*="background:#ffffff;color:#5B6371"], section[style*="background:#F5F6F7"], div[style*="background:#F5F6F7"], footer { background:transparent !important; }
+section { background:transparent !important; }
+/* 2. Barre de navigation en verre dépoli */
+[data-navwrap] { background:transparent !important; }
+[data-navinner] { background:rgba(255,255,255,.55) !important; border:1px solid rgba(255,255,255,.75) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(170%); backdrop-filter:blur(18px) saturate(170%);
+  box-shadow:0 10px 30px -10px rgba(184,72,15,.25), inset 0 1px 0 rgba(255,255,255,.8) !important; }
+/* 3. Cartes en verre */
+[data-card] { background:rgba(255,255,255,.52) !important; border:1px solid rgba(255,255,255,.8) !important;
+  -webkit-backdrop-filter:blur(16px) saturate(160%); backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:0 18px 40px -22px rgba(184,72,15,.35), inset 0 1px 0 rgba(255,255,255,.9) !important; }
+/* 4. Encadrés pêche (géofencing, bloc formulaire) en verre teinté */
+[data-contact], div[style*="background:#FDF0E8"], div[style*="background: rgb(253, 240, 232)"] { background:linear-gradient(135deg, rgba(253,240,232,.62), rgba(255,255,255,.38)) !important;
+  border:1px solid rgba(255,255,255,.75) !important; -webkit-backdrop-filter:blur(20px) saturate(160%); backdrop-filter:blur(20px) saturate(160%);
+  box-shadow:0 30px 70px -40px rgba(184,72,15,.45), inset 0 1px 0 rgba(255,255,255,.85) !important; }
+[data-formcard] { background:rgba(255,255,255,.7) !important; -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,.9); }
