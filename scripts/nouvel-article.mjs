@@ -8,7 +8,7 @@ import { illustrer } from './illustrer.mjs';
 
 const ROOT = process.cwd();
 const SITE = 'https://admova.fr';
-const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5';
+const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
 const KEY = process.env.ANTHROPIC_API_KEY;
 if (!KEY) { console.error('ANTHROPIC_API_KEY manquant.'); process.exit(1); }
 
