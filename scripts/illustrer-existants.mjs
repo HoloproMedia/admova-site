@@ -9,7 +9,7 @@ import { illustrer } from './illustrer.mjs';
 const ROOT = process.cwd();
 const KEY = process.env.ANTHROPIC_API_KEY;
 const UNSPLASH = process.env.UNSPLASH_ACCESS_KEY;
-const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5';
+const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
 if (!KEY) { console.error('ANTHROPIC_API_KEY manquant.'); process.exit(1); }
 if (!UNSPLASH) console.warn('UNSPLASH_ACCESS_KEY absent : seuls les graphiques seront ajoutés.');
 
