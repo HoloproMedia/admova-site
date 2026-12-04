@@ -1,6 +1,6 @@
 // Admova — rédaction automatique d'un article hebdomadaire.
 // Lancé chaque lundi par .github/workflows/seo-hebdo.yml.
-// Node 20, aucune dépendance. Nécessite le secret ANTHROPIC_API_KEY.
+// Node 24, aucune dépendance. Nécessite le secret ANTHROPIC_API_KEY.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -69,19 +69,32 @@ Règles d'écriture :
 - Chaque h2 fait 60 caractères au maximum : un titre court, pas une phrase entière.
 - N'attribue jamais à Admova une méthode, un outil ou une mesure absents des faits autorisés (groupe témoin, suivi des visites en magasin, taux de conversion…). Un principe général du marché peut être expliqué, en précisant qu'il ne s'agit pas d'une offre Admova.
 
-Réponds UNIQUEMENT par un objet JSON valide, sans texte autour :
+Rends l'article avec l'outil « article », selon cette structure :
 {"kicker":"1 à 2 mots","h1":"titre avec point final","title":"titre SEO de 55 à 65 caractères se terminant par — Admova","desc":"meta description de 140 à 160 caractères","lead":"chapô de 1 ou 2 phrases","blocks":[{"h2":"...","ps":["..."],"ul":["..."],"table":{"head":["..."],"rows":[["..."]]},"note":"..."}]}
 Dans chaque bloc, "ul", "table" et "note" sont facultatifs (mets [] ou null).`;
 
-const res = await fetch('https://api.anthropic.com/v1/messages', {
-  method: 'POST',
-  headers: { 'content-type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01' },
-  body: JSON.stringify({ model: MODEL, max_tokens: 4000, messages: [{ role: 'user', content: prompt }] }),
-});
-if (!res.ok) { console.error('Erreur API', res.status, await res.text()); process.exit(1); }
-const data = await res.json();
-const txt = data.content.map(c => c.text || '').join('');
-const a = JSON.parse(txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1));
+// Réponse structurée : l'API renvoie directement un objet (pas de JSON à analyser), avec 3 essais.
+const STR = { type: 'string' };
+const SCHEMA = { type: 'object', required: ['kicker', 'h1', 'title', 'desc', 'lead', 'blocks'], properties: {
+  kicker: STR, h1: STR, title: STR, desc: STR, lead: STR,
+  blocks: { type: 'array', items: { type: 'object', required: ['h2', 'ps'], properties: {
+    h2: STR, ps: { type: 'array', items: STR }, ul: { type: 'array', items: STR },
+    table: { type: ['object', 'null'], properties: { head: { type: 'array', items: STR }, rows: { type: 'array', items: { type: 'array', items: STR } } } },
+    note: { type: ['string', 'null'] } } } } } };
+let a = null;
+for (let essai = 1; essai <= 3 && !a; essai++) {
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01' },
+    body: JSON.stringify({ model: MODEL, max_tokens: 6000, tools: [{ name: 'article', description: "Enregistre l'article rédigé.", input_schema: SCHEMA }], tool_choice: { type: 'tool', name: 'article' }, messages: [{ role: 'user', content: prompt }] }),
+  });
+  if (!res.ok) { console.error('Erreur API', res.status, await res.text()); if (essai === 3) process.exit(1); continue; }
+  const data = await res.json();
+  const out = (data.content || []).find(c => c.type === 'tool_use');
+  if (out && out.input && Array.isArray(out.input.blocks) && out.input.blocks.length) a = out.input;
+  else console.error('Réponse incomplète, nouvel essai', essai, data.stop_reason);
+}
+if (!a) { console.error('Article non généré après 3 essais.'); process.exit(1); }
 
 // ---------- typographie française ----------
 const NB = '\u00A0', AP = '\u2019';
