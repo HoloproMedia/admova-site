@@ -1,0 +1,45 @@
+# Admova — contrôle hebdomadaire de l'indexation Google (API Search Console).
+# Le rapport est tenu à jour dans un ticket GitHub « Rapport Search Console », que Claude lit et traite chaque mardi.
+name: Contrôle Search Console
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Inspecter les pages
+        id: gsc
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: node scripts/search-console.mjs
+      - name: Garder le rapport détaillé
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-search-console
+          path: .gsc-rapport.json
+          include-hidden-files: true
+      - name: Mettre à jour le ticket
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBLEMES: ${{ steps.gsc.outputs.problemes }}
+        run: |
+          gh label create search-console --color D85A1A --description "Rapport Search Console" 2>/dev/null || true
+          N=$(gh issue list --label search-console --state open --json number --jq '.[0].number')
+          if [ -z "$N" ]; then
+            gh issue create --title "Rapport Search Console" --label search-console --body-file .gsc-rapport.md
+          else
+            gh issue edit "$N" --body-file .gsc-rapport.md
+            gh issue comment "$N" --body "Rapport mis à jour : $PROBLEMES problème(s) à corriger."
+          fi
