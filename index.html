@@ -757,28 +757,23 @@ Les volumes et estimations affichés sont communiqués à titre purement indicat
     #hero [data-heromedia] { max-width: none !important; }
   }
 
-  /* ---- chiffres compacts sous la vidéo ---- */
-  [data-herostats] { width: 100%; box-sizing: border-box; }
-  [data-hstat] { position: relative; }
-  [data-hstat] + [data-hstat]::before { content: ""; position: absolute; left: -13px; top: 50%; width: 4px; height: 4px; margin-top: -1px; border-radius: 9999px; background: #D85A1A; }
+  /* ---- partenaires de diffusion sous la vidéo ---- */
+  [data-partners] { width: 100%; margin-top: 18px; box-sizing: border-box; container-type: inline-size; }
+  [data-partners] p { margin: 0 0 10px; font-size: 13px; line-height: 1.4; font-weight: 500; color: #5B6371; }
+  [data-partners] ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: space-between; align-items: center; }
+  [data-partners] li { display: flex; align-items: center; justify-content: center; }
+  [data-partners] img { display: block; width: auto; height: calc(var(--ph) * min(1px, 100cqw / 560)); }
+  @media (max-width: 640px) {
+    [data-partners] p { text-align: center; }
+    [data-partners] ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 12px; }
+    [data-partners] img { height: calc(var(--ph) * .78px); }
+  }
 
   /* ---- le héros occupe tout le premier écran : les enseignes arrivent au défilement ---- */
   #hero { min-height: calc(100vh - 92px); min-height: calc(100svh - 92px); box-sizing: border-box; }
   @media (min-width: 861px) { #hero { align-content: center; } }
 
 
-  /* ---- chiffres : une seule ligne, taille ajustée à la largeur de la vidéo ---- */
-  @media (max-width: 640px) {
-    [data-herostats] { flex-wrap: wrap !important; column-gap: 20px !important; row-gap: 8px; }
-    [data-herostats] [data-hstat] > span:first-child { font-size: 16px !important; }
-    [data-herostats] [data-hstat] > span:last-child { font-size: 13px !important; }
-    [data-herostats] [data-hstat] + [data-hstat]::before { left: -11px; }
-  }
-  [data-herostats] [data-hstat] { flex: none; white-space: nowrap; }
-  @media (max-width: 480px) { [data-herostats] [data-hlong] { display: none; } }
-  [data-herostats] [data-hstat] > span:first-child { font-size: clamp(15px, 1.25vw, 18px) !important; }
-  [data-herostats] [data-hstat] > span:last-child { font-size: clamp(12.5px, 1vw, 14px) !important; white-space: nowrap !important; }
-  @media (max-width: 480px) { [data-herostats] { flex-wrap: nowrap !important; column-gap: 8px !important; justify-content: space-between; } [data-herostats] [data-hstat] { gap: 4px !important; } [data-herostats] [data-hstat] > span:first-child { font-size: 14px !important; } [data-herostats] [data-hstat] > span:last-child { font-size: 11.5px !important; } [data-herostats] [data-hstat] + [data-hstat]::before { display: none; } }
 </style>
 <script src="/support.js"></script>
 <script src="/scalecity.js" defer></script>
@@ -905,19 +900,16 @@ Les volumes et estimations affichés sont communiqués à titre purement indicat
         <span data-vidtime="">0:00 / 0:00</span>
       </figcaption>
     </figure>
-    <div data-reveal="" data-herostats="" style="--d:260ms;margin-top:16px;display:flex;flex-wrap:nowrap;align-items:baseline;column-gap:clamp(14px,1.6vw,24px);row-gap:8px;white-space:nowrap">
-      <span data-hstat="" style="display:inline-flex;align-items:baseline;gap:6px">
-        <span style="font-size:17px;font-weight:800;letter-spacing:-0.4px;color:#0A0A0A;font-variant-numeric:tabular-nums;white-space:nowrap"><span data-count="" data-to="1600" data-suffix="+">0</span></span>
-        <span style="font-size:13.5px;color:#5B6371;white-space:nowrap">apps, TV et streaming</span>
-      </span>
-      <span data-hstat="" style="display:inline-flex;align-items:baseline;gap:6px">
-        <span style="font-size:17px;font-weight:800;letter-spacing:-0.4px;color:#0A0A0A;font-variant-numeric:tabular-nums;white-space:nowrap"><span data-count="" data-to="500" data-suffix="">0</span></span>
-        <span style="font-size:13.5px;color:#5B6371;white-space:nowrap">campagnes<span data-hlong=""> lancées</span></span>
-      </span>
-      <span data-hstat="" style="display:inline-flex;align-items:baseline;gap:6px">
-        <span style="font-size:17px;font-weight:800;letter-spacing:-0.4px;color:#0A0A0A;font-variant-numeric:tabular-nums;white-space:nowrap"><span data-count="" data-to="10" data-suffix="">0</span></span>
-        <span style="font-size:13.5px;color:#5B6371;white-space:nowrap">pays<span data-hlong=""> couverts</span></span>
-      </span>
+    <div data-reveal="" data-partners="" style="--d:260ms">
+      <p>Nos principaux partenaires de diffusion</p>
+      <ul>
+        <li><img src="/assets/partenaires/tf1-business-partners.webp" alt="TF1 Business Partners" width="543" height="92" decoding="async" style="--ph:23"></li>
+        <li><img src="/assets/partenaires/m6-plus.webp" alt="M6+" width="200" height="104" decoding="async" style="--ph:26"></li>
+        <li><img src="/assets/partenaires/bfm.webp" alt="BFM" width="128" height="128" decoding="async" style="--ph:32"></li>
+        <li><img src="/assets/partenaires/netflix.webp" alt="Netflix" width="325" height="88" decoding="async" style="--ph:22"></li>
+        <li><img src="/assets/partenaires/canal-plus.webp" alt="Canal+" width="368" height="68" decoding="async" style="--ph:17"></li>
+        <li><img src="/assets/partenaires/disney-plus.webp" alt="Disney+" width="257" height="140" decoding="async" style="--ph:35"></li>
+      </ul>
     </div>
   </div>
 </section>
