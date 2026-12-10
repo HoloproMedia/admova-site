@@ -288,7 +288,7 @@
   </url>
   <url>
     <loc>https://admova.fr/ressources/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/ressources/"/>
@@ -837,5 +837,18 @@
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/"/>
   </url>
 </urlset>
