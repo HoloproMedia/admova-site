@@ -137,6 +137,7 @@ Admova is a geotargeted advertising network for mobile and connected TV: full-sc
 ## Ressources
 
 - [Ressources — guides et analyses](https://admova.fr/ressources/)
+- [Publicité multi-sites : répartir le budget par zone](https://admova.fr/publicite-multi-sites-geolocalisee-budget-par-point-de-vente/) : Publicité multi-sites : arbitrez le budget entre vos magasins selon population, concurrence, saisonnalité et panier moyen, avec un geofence par site.
 - [Un visuel publicitaire mobile efficace en plein écran 9:16](https://admova.fr/brief-creatif-interstitiel/) : Visuel publicitaire mobile : les règles d’un bon interstitiel 9:16, du message au format, et comment Admova crée et diffuse votre visuel en 48 h.
 - [Publicité géolocalisée à l’international : 10 pays couverts](https://admova.fr/publicite-geolocalisee-international/) : Diffusez vos campagnes géolocalisées en France, aux États-Unis, au Royaume-Uni, au Canada, en Belgique, en Suisse, au Luxembourg, en Espagne, en Italie et aux Émirats arabes unis.
 - [Pourquoi la TV connectée capte mieux l’attention publicitaire](https://admova.fr/attention-publicitaire-tv-apps-reseaux-sociaux/) : L’attention publicitaire diffère selon les écrans. TV connectée et applications plein écran offrent un contexte plus favorable que certains formats web.
