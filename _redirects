@@ -10,26 +10,31 @@
 /blog/*            /ressources/   301
 /articles          /ressources/   301
 # Anciennes pages (export Search Console du 16/11/2026)
-/publicite-mobile-fast-food-paris             /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-fast-food-nantes            /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-fast-food-lille             /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-fast-food-toulouse          /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-fast-food-nice              /publicite-geolocalisee-restaurant/   301
+/publicite-mobile-fast-food-paris             /publicite-geolocalisee-paris/        301
+/publicite-mobile-fast-food-nantes            /publicite-geolocalisee-nantes/       301
+/publicite-mobile-fast-food-lille             /publicite-geolocalisee-lille/        301
+/publicite-mobile-fast-food-toulouse          /publicite-geolocalisee-toulouse/     301
+/publicite-mobile-fast-food-nice              /publicite-geolocalisee-nice/         301
 /publicite-mobile-fast-food                   /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-restaurant-paris            /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-restaurant-lyon             /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-restaurant-marseille        /publicite-geolocalisee-restaurant/   301
+/publicite-mobile-restaurant-paris            /publicite-geolocalisee-paris/        301
+/publicite-mobile-restaurant-lyon             /publicite-geolocalisee-lyon/         301
+/publicite-mobile-restaurant-marseille        /publicite-geolocalisee-marseille/    301
 /publicite-mobile-restaurant                  /publicite-geolocalisee-restaurant/   301
 /publicite-mobile-pizzeria                    /publicite-geolocalisee-restaurant/   301
 /guides/publicite-mobile-vs-reseaux-sociaux   /notoriete-locale-image-de-marque/    301
 # Anciennes pages (export Search Console du 19/11/2026 — « Explorée, actuellement non indexée »)
-/publicite-mobile-fast-food-marseille         /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-fast-food-lyon              /publicite-geolocalisee-restaurant/   301
-/publicite-mobile-fast-food-bordeaux          /publicite-geolocalisee-restaurant/   301
+/publicite-mobile-fast-food-marseille         /publicite-geolocalisee-marseille/    301
+/publicite-mobile-fast-food-lyon              /publicite-geolocalisee-lyon/         301
+/publicite-mobile-fast-food-bordeaux          /publicite-geolocalisee-bordeaux/     301
 /publicite-mobile-restauration                /secteur-restauration/                301
 /publicite-mobile-boulangerie                 /secteur-restauration/                301
 /pourquoi-linterstitiel                       /publicite-interstitielle-mobile/     301
 /guides/publicite-mobile-restauration         /secteur-restauration/                301
 /guides/combien-coute-publicite-mobile-restaurant  /publicite-geolocalisee-restaurant/  301
 /guides/*                                     /ressources/                          301
+# Liens de modèle mal lus par Google (export Search Console du 10/12/2026) : page inexistante, à oublier
+/%7B%7B*                                      /404/index.html                       410
+/applications-partenaires/%7B%7B*             /404/index.html                       410
+/{{*                                          /404/index.html                       410
+/applications-partenaires/{{*                 /404/index.html                       410
 /*                 /404/index.html   404
