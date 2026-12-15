@@ -19,18 +19,32 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Vérifier que la clé Google est en place
+        id: cle
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$GSC_SERVICE_ACCOUNT" ]; then
+            echo "::notice::Clé GSC_SERVICE_ACCOUNT pas encore ajoutée dans GitHub : contrôle sauté."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Inspecter les pages
+        if: steps.cle.outputs.ok == 'true'
         id: gsc
         env:
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
         run: node scripts/search-console.mjs
       - name: Garder le rapport détaillé
+        if: steps.cle.outputs.ok == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: rapport-search-console
           path: .gsc-rapport.json
           include-hidden-files: true
       - name: Mettre à jour le ticket
+        if: steps.cle.outputs.ok == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           PROBLEMES: ${{ steps.gsc.outputs.problemes }}
