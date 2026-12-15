@@ -1,1 +1,81 @@
-[]
+[
+  {
+    "semaine": "2026-12-06 → 2026-12-12",
+    "date": "2026-12-15",
+    "clics": 8,
+    "impressions": 337,
+    "mots": {
+      "publicité géolocalisée": {
+        "position": 29.6,
+        "impressions": 23,
+        "clics": 1
+      },
+      "publicité géociblée": null,
+      "géociblage": {
+        "position": 7.7,
+        "impressions": 6,
+        "clics": 0
+      },
+      "géofencing": {
+        "position": 40,
+        "impressions": 46,
+        "clics": 0
+      },
+      "geofencing": {
+        "position": 40,
+        "impressions": 46,
+        "clics": 0
+      },
+      "zone de chalandise": {
+        "position": 40.2,
+        "impressions": 30,
+        "clics": 0
+      },
+      "publicité tv connectée": {
+        "position": 22.4,
+        "impressions": 11,
+        "clics": 0
+      },
+      "publicité tv pme": null,
+      "publicité tv locale": null,
+      "tf1 admanager": {
+        "position": 18,
+        "impressions": 3,
+        "clics": 0
+      },
+      "tf1 business partners": {
+        "position": 5,
+        "impressions": 1,
+        "clics": 0
+      },
+      "publicité tf1": null,
+      "publicité mobile": {
+        "position": 10,
+        "impressions": 2,
+        "clics": 0
+      },
+      "publicité interstitielle": {
+        "position": 5,
+        "impressions": 2,
+        "clics": 0
+      },
+      "drive to store": null,
+      "régie publicitaire": {
+        "position": 12,
+        "impressions": 4,
+        "clics": 0
+      },
+      "publicité locale": null,
+      "publicité restaurant": {
+        "position": 80,
+        "impressions": 1,
+        "clics": 0
+      },
+      "admova": {
+        "position": 2,
+        "impressions": 23,
+        "clics": 7
+      }
+    }
+  }
+]
