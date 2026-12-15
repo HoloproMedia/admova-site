@@ -37,4 +37,6 @@
 /applications-partenaires/%7B%7B*             /404/index.html                       410
 /{{*                                          /404/index.html                       410
 /applications-partenaires/{{*                 /404/index.html                       410
+/data/*            /404/index.html   404!
+/scripts/*         /404/index.html   404!
 /*                 /404/index.html   404
