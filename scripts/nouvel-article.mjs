@@ -48,6 +48,9 @@ const FAITS_ADMOVA = `
 - 500 campagnes lancées, plus de 120 enseignes clientes (KFC, McDonald's, Burger King, E.Leclerc, BMW, AXA).
 - Création du visuel incluse, mise en ligne en 48 h. Couverture : France, États-Unis, Royaume-Uni, Canada, Belgique, Suisse, Luxembourg, Espagne, Italie, Émirats arabes unis.
 - Prix : campagnes à partir de 300 € par mois, création du visuel incluse.
+- Admova a rejoint le programme TF1 Business Partners de TF1 PUB (déc. 2026) : diffusion des spots vidéo des PME sur TF1+, ciblés par ville, via la plateforme TF1 AdManager. Page : https://admova.fr/tf1-business-partners/
+- TF1+ est la 1re plateforme de streaming gratuite en France ; 2 Français sur 3 la regardent chaque mois (Médiamétrie, Restit TV, janvier-juin 2026). Formats : pré-roll et mid-roll, non désactivables.
+- TF1 AdManager (TF1 PUB, lancé en 2026) : ticket d'entrée annoncé à 1 000 € par campagne (source : TF1 PUB / CB News).
 - Rayons indicatifs : restauration et immobilier 500 m à 2 km ; commerce 1 à 3 km ; santé et services 3 à 8 km ; hôtellerie 10 à 20 km ; automobile 15 à 30 km.
 - Marché France 2026 (WPP Media, This Year Next Year, juin 2026) : 29,7 Md€ (+4,9 %) ; TV connectée 961 M€ (+24,7 %) ; TV linéaire −7,9 % ; retail media 1,66 Md€ (+9,2 %).`;
 

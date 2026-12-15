@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 jobs:
   article:
@@ -25,6 +26,7 @@ jobs:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: node scripts/nouvel-article.mjs
       - name: Ouvrir la pull request
+        id: cpr
         if: steps.redaction.outputs.slug != ''
         uses: peter-evans/create-pull-request@v6
         with:
@@ -42,3 +44,10 @@ jobs:
             scripts/sujets.json
             scripts/photos.json
           delete-branch: true
+      - name: Publier l'article (fusion automatique)
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr merge ${{ steps.cpr.outputs.pull-request-number }} --merge --delete-branch
+          gh workflow run indexnow.yml --ref main || true
