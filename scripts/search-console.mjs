@@ -63,14 +63,32 @@ const attente = res.filter(r => !probleme(r) && r.verdict !== 'PASS');
 const ok = res.filter(r => r.verdict === 'PASS' && !probleme(r));
 const smPb = sitemaps.filter(s => +s.errors > 0 || +s.warnings > 0);
 
+// ---------- performances de recherche (3 derniers mois) ----------
+const jour = (d) => new Date(Date.now() - d * 864e5).toISOString().slice(0, 10);
+const perf = async (dims, limit = 1000) => {
+  try { return (await api(`https://www.googleapis.com/webmasters/v3/sites/${S}/searchAnalytics/query`, { startDate: jour(93), endDate: jour(3), dimensions: dims, rowLimit: limit })).rows || []; }
+  catch (e) { console.error('Performances indisponibles :', String(e.message || e).slice(0, 200)); return []; }
+};
+const requetes = await perf(['query']);
+const pagesPerf = await perf(['page']);
+const reqPages = await perf(['query', 'page'], 5000);
+const totalClics = requetes.reduce((a, r) => a + r.clicks, 0), totalImp = requetes.reduce((a, r) => a + r.impressions, 0);
+const fmt = (r) => `| ${r.keys.join(' | ')} | ${r.clicks} | ${r.impressions} | ${(r.ctr * 100).toFixed(1)} % | ${r.position.toFixed(1)} |`;
+const top = [...requetes].sort((a, b) => b.impressions - a.impressions).slice(0, 25);
+const opport = requetes.filter(r => r.position >= 4 && r.position <= 20 && r.impressions >= 5).sort((a, b) => b.impressions - a.impressions).slice(0, 25);
+const perfMd = ['## Performances Google (3 derniers mois)', '', `Clics : **${totalClics}** · Impressions : **${totalImp}**`, '',
+  '### Requêtes les plus vues', '| Requête | Clics | Impressions | Taux de clic | Position |', '|---|---|---|---|---|', ...top.map(fmt), '',
+  '### Opportunités (positions 4 à 20)', '| Requête | Clics | Impressions | Taux de clic | Position |', '|---|---|---|---|---|', ...(opport.length ? opport.map(fmt) : ['| — | | | | |']), '',
+  '### Pages les plus vues', '| Page | Clics | Impressions | Taux de clic | Position |', '|---|---|---|---|---|', ...[...pagesPerf].sort((a, b) => b.impressions - a.impressions).slice(0, 15).map(fmt), ''].join('\n');
+
 const ligne = (r) => `- ${r.url}\n  - ${r.erreur ? 'Erreur API : ' + r.erreur : [r.etat, connu(r.recuperation) && r.recuperation !== 'SUCCESSFUL' ? 'récupération : ' + r.recuperation : '', connu(r.robots) && r.robots !== 'ALLOWED' ? 'robots.txt : ' + r.robots : '', connu(r.indexation) && r.indexation !== 'INDEXING_ALLOWED' ? 'indexation : ' + r.indexation : '', r.canonGoogle && r.canonPage && r.canonGoogle !== r.canonPage ? `canonique choisie par Google : ${r.canonGoogle} (page : ${r.canonPage})` : '', ...(r.rich || [])].filter(Boolean).join(' · ')}${r.exploration ? ' · dernière exploration ' + r.exploration.slice(0, 10) : ''}`;
 const md = [`# Rapport Search Console — ${new Date().toISOString().slice(0, 10)}`, '',
   `Propriété : \`${site}\` · ${urls.length} adresses du sitemap inspectées.`, '',
   `- Indexées sans problème : **${ok.length}**`, `- À corriger : **${pb.length}**`, `- Pas encore indexées (en attente, rien de cassé) : **${attente.length}**`, '',
   '## À corriger', pb.length ? pb.map(ligne).join('\n') : 'Rien.', '',
   '## Sitemaps', sitemaps.map(s => `- ${s.path} : ${s.errors || 0} erreur(s), ${s.warnings || 0} avertissement(s), dernier téléchargement ${String(s.lastDownloaded || '').slice(0, 10)}`).join('\n') || 'Aucun sitemap déclaré.', '',
-  '## Pas encore indexées', attente.length ? attente.map(ligne).join('\n') : 'Aucune.', ''].join('\n');
+  '## Pas encore indexées', attente.length ? attente.map(ligne).join('\n') : 'Aucune.', '', perfMd].join('\n');
 fs.writeFileSync('.gsc-rapport.md', md);
-fs.writeFileSync('.gsc-rapport.json', JSON.stringify({ site, date: new Date().toISOString(), sitemaps, resultats: res }, null, 2));
+fs.writeFileSync('.gsc-rapport.json', JSON.stringify({ site, date: new Date().toISOString(), sitemaps, resultats: res, requetes, pages: pagesPerf, requetesPages: reqPages }, null, 2));
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `problemes=${pb.length + smPb.length}\nattente=${attente.length}\n`);
 console.log(md);
