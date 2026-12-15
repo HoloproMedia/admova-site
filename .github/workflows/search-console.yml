@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -36,6 +36,13 @@ jobs:
         env:
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
         run: node scripts/search-console.mjs
+      - name: Enregistrer l'historique des positions
+        if: steps.cle.outputs.ok == 'true'
+        run: |
+          git config user.name "admova-seo-bot"
+          git config user.email "contact@admova.fr"
+          git add data/positions.json
+          git diff --cached --quiet || (git commit -m "Suivi des positions : semaine du $(date +%F)" && git push)
       - name: Garder le rapport détaillé
         if: steps.cle.outputs.ok == 'true'
         uses: actions/upload-artifact@v4

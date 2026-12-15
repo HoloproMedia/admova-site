@@ -81,8 +81,30 @@ const perfMd = ['## Performances Google (3 derniers mois)', '', `Clics : **${tot
   '### Opportunités (positions 4 à 20)', '| Requête | Clics | Impressions | Taux de clic | Position |', '|---|---|---|---|---|', ...(opport.length ? opport.map(fmt) : ['| — | | | | |']), '',
   '### Pages les plus vues', '| Page | Clics | Impressions | Taux de clic | Position |', '|---|---|---|---|---|', ...[...pagesPerf].sort((a, b) => b.impressions - a.impressions).slice(0, 15).map(fmt), ''].join('\n');
 
+// ---------- classement de la semaine sur les mots importants ----------
+const norm = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-'’]/g, ' ').replace(/\s+/g, ' ').trim();
+let semaine = [];
+try { semaine = (await api(`https://www.googleapis.com/webmasters/v3/sites/${S}/searchAnalytics/query`, { startDate: jour(9), endDate: jour(3), dimensions: ['query'], rowLimit: 5000 })).rows || []; }
+catch (e) { console.error('Semaine indisponible :', String(e.message || e).slice(0, 200)); }
+const mots = JSON.parse(fs.readFileSync('data/mots-cles.json', 'utf8'));
+const histo = fs.existsSync('data/positions.json') ? JSON.parse(fs.readFileSync('data/positions.json', 'utf8')) : [];
+const snap = { semaine: `${jour(9)} → ${jour(3)}`, date: jour(0), clics: semaine.reduce((a, r) => a + r.clicks, 0), impressions: semaine.reduce((a, r) => a + r.impressions, 0), mots: {} };
+for (const m of mots) {
+  const k = norm(m), rows = semaine.filter(r => norm(r.keys[0]).includes(k));
+  const imp = rows.reduce((a, r) => a + r.impressions, 0);
+  snap.mots[m] = imp ? { position: +(rows.reduce((a, r) => a + r.position * r.impressions, 0) / imp).toFixed(1), impressions: imp, clics: rows.reduce((a, r) => a + r.clicks, 0) } : null;
+}
+const prec = histo.filter(h => h.date !== snap.date).slice(-1)[0];
+const nouvHisto = [...histo.filter(h => h.date !== snap.date), snap].slice(-104);
+fs.writeFileSync('data/positions.json', JSON.stringify(nouvHisto, null, 2));
+const fleche = (m) => { const a = snap.mots[m], b = prec && prec.mots[m]; if (!a) return '—'; if (!b) return 'nouveau'; const d = b.position - a.position; return Math.abs(d) < 0.5 ? '=' : d > 0 ? `▲ +${d.toFixed(1)}` : `▼ ${d.toFixed(1)}`; };
+const classMd = ['## Classement de la semaine sur les mots importants', '', `Semaine ${snap.semaine} · Clics : **${snap.clics}**${prec ? ` (semaine d'avant : ${prec.clics})` : ''} · Impressions : **${snap.impressions}**${prec ? ` (${prec.impressions})` : ''}`, '',
+  '| Mot-clé | Position moyenne | Évolution | Impressions | Clics |', '|---|---|---|---|---|',
+  ...mots.map(m => { const a = snap.mots[m]; return `| ${m} | ${a ? a.position : 'pas encore visible'} | ${fleche(m)} | ${a ? a.impressions : 0} | ${a ? a.clics : 0} |`; }),
+  '', '_Position moyenne sur Google pour toutes les recherches contenant ce mot-clé (1 = premier résultat, 1re page = 1 à 10). ▲ = on monte._', ''].join('\n');
+
 const ligne = (r) => `- ${r.url}\n  - ${r.erreur ? 'Erreur API : ' + r.erreur : [r.etat, connu(r.recuperation) && r.recuperation !== 'SUCCESSFUL' ? 'récupération : ' + r.recuperation : '', connu(r.robots) && r.robots !== 'ALLOWED' ? 'robots.txt : ' + r.robots : '', connu(r.indexation) && r.indexation !== 'INDEXING_ALLOWED' ? 'indexation : ' + r.indexation : '', r.canonGoogle && r.canonPage && r.canonGoogle !== r.canonPage ? `canonique choisie par Google : ${r.canonGoogle} (page : ${r.canonPage})` : '', ...(r.rich || [])].filter(Boolean).join(' · ')}${r.exploration ? ' · dernière exploration ' + r.exploration.slice(0, 10) : ''}`;
-const md = [`# Rapport Search Console — ${new Date().toISOString().slice(0, 10)}`, '',
+const md = [`# Rapport Search Console — ${new Date().toISOString().slice(0, 10)}`, '', classMd,
   `Propriété : \`${site}\` · ${urls.length} adresses du sitemap inspectées.`, '',
   `- Indexées sans problème : **${ok.length}**`, `- À corriger : **${pb.length}**`, `- Pas encore indexées (en attente, rien de cassé) : **${attente.length}**`, '',
   '## À corriger', pb.length ? pb.map(ligne).join('\n') : 'Rien.', '',
