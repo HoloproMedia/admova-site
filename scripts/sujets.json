@@ -1,5 +1,40 @@
 [
   {
+    "slug": "prix-publicite-tv-pme",
+    "motcle": "prix publicité TV PME",
+    "sujet": "Combien coûte une publicité à la télévision pour une PME en 2026 : TV classique, TV connectée, TF1+, et ce qui fait varier le budget"
+  },
+  {
+    "slug": "tf1-admanager-pme",
+    "motcle": "TF1 AdManager",
+    "sujet": "TF1 AdManager expliqué aux PME : à quoi sert la plateforme, budget d'entrée, ciblage local, et l'intérêt de passer par un TF1 Business Partner"
+  },
+  {
+    "slug": "tv-segmentee-adressable",
+    "motcle": "TV segmentée",
+    "sujet": "TV segmentée (TV adressable) : définition, fonctionnement, différence avec la TV connectée et usages pour une enseigne locale"
+  },
+  {
+    "slug": "geo-conquesting-concurrents",
+    "motcle": "géo-conquesting",
+    "sujet": "Géo-conquesting : diffuser sa publicité autour des points de vente concurrents, intérêt, limites et bonnes pratiques"
+  },
+  {
+    "slug": "publicite-rachat-or-geolocalisee",
+    "motcle": "publicité rachat d'or",
+    "sujet": "Publicité pour un comptoir de rachat d'or : toucher les habitants de sa zone sur mobile et TV connectée, messages et moments clés"
+  },
+  {
+    "slug": "publicite-opticien-locale",
+    "motcle": "publicité opticien",
+    "sujet": "Publicité locale pour un opticien : attirer les clients de sa zone de chalandise avec le mobile et la TV connectée"
+  },
+  {
+    "slug": "publicite-salle-de-sport-locale",
+    "motcle": "publicité salle de sport",
+    "sujet": "Publicité locale pour une salle de sport : remplir les inscriptions de janvier et de septembre grâce au géociblage"
+  },
+  {
     "slug": "geo-reperage-publicite-commerce",
     "motcle": "géo-repérage",
     "sujet": "Le géo-repérage appliqué au commerce de proximité : définir un périmètre autour d'une boutique et en mesurer l'effet"
