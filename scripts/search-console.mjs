@@ -54,15 +54,16 @@ for (const u of urls) {
 }
 
 // ---------- tri ----------
-const probleme = (r) => r.erreur || r.verdict === 'FAIL' || (r.recuperation && r.recuperation !== 'SUCCESSFUL')
-  || (r.robots && r.robots !== 'ALLOWED') || (r.indexation && r.indexation !== 'INDEXING_ALLOWED')
+const connu = (v) => v && !/UNSPECIFIED$/.test(v); // « non précisé » = page pas encore explorée, pas une erreur
+const probleme = (r) => r.erreur || r.verdict === 'FAIL' || (connu(r.recuperation) && r.recuperation !== 'SUCCESSFUL')
+  || (connu(r.robots) && r.robots !== 'ALLOWED') || (connu(r.indexation) && r.indexation !== 'INDEXING_ALLOWED')
   || (r.canonGoogle && r.canonPage && r.canonGoogle !== r.canonPage) || r.richVerdict === 'FAIL' || r.rich.some(x => /ERROR/.test(x));
 const pb = res.filter(probleme);
 const attente = res.filter(r => !probleme(r) && r.verdict !== 'PASS');
 const ok = res.filter(r => r.verdict === 'PASS' && !probleme(r));
 const smPb = sitemaps.filter(s => +s.errors > 0 || +s.warnings > 0);
 
-const ligne = (r) => `- ${r.url}\n  - ${r.erreur ? 'Erreur API : ' + r.erreur : [r.etat, r.recuperation && r.recuperation !== 'SUCCESSFUL' ? 'récupération : ' + r.recuperation : '', r.robots && r.robots !== 'ALLOWED' ? 'robots.txt : ' + r.robots : '', r.indexation && r.indexation !== 'INDEXING_ALLOWED' ? 'indexation : ' + r.indexation : '', r.canonGoogle && r.canonPage && r.canonGoogle !== r.canonPage ? `canonique choisie par Google : ${r.canonGoogle} (page : ${r.canonPage})` : '', ...(r.rich || [])].filter(Boolean).join(' · ')}${r.exploration ? ' · dernière exploration ' + r.exploration.slice(0, 10) : ''}`;
+const ligne = (r) => `- ${r.url}\n  - ${r.erreur ? 'Erreur API : ' + r.erreur : [r.etat, connu(r.recuperation) && r.recuperation !== 'SUCCESSFUL' ? 'récupération : ' + r.recuperation : '', connu(r.robots) && r.robots !== 'ALLOWED' ? 'robots.txt : ' + r.robots : '', connu(r.indexation) && r.indexation !== 'INDEXING_ALLOWED' ? 'indexation : ' + r.indexation : '', r.canonGoogle && r.canonPage && r.canonGoogle !== r.canonPage ? `canonique choisie par Google : ${r.canonGoogle} (page : ${r.canonPage})` : '', ...(r.rich || [])].filter(Boolean).join(' · ')}${r.exploration ? ' · dernière exploration ' + r.exploration.slice(0, 10) : ''}`;
 const md = [`# Rapport Search Console — ${new Date().toISOString().slice(0, 10)}`, '',
   `Propriété : \`${site}\` · ${urls.length} adresses du sitemap inspectées.`, '',
   `- Indexées sans problème : **${ok.length}**`, `- À corriger : **${pb.length}**`, `- Pas encore indexées (en attente, rien de cassé) : **${attente.length}**`, '',
