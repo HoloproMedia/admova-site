@@ -71,5 +71,11 @@ html.fond-sombre #avis [data-avis-note] [data-btn], html.fond-sombre #avis [data
 #hero [data-live], #zone [data-live]{ margin-bottom:4px; }
 html.fond-sombre :is(#hero,#zone) [data-live] span:not(.pt){ color:#FFB88A !important; }
 @media (max-width:860px){ [data-r2="zone"]{ grid-template-columns:1fr !important; gap:28px !important; } #zone h2{ font-size:40px !important; } [data-zone]{ height:320px !important; } }
-/* carte TV seule : image en bandeau, pas un carré géant */
-#pourquoi [data-r="two"] > [data-card] :is(video,img){ width:100% !important; height:440px !important; max-height:52vw; object-fit:cover; object-position:center 40%; }
+/* carte TV : photo à gauche à sa taille réelle (nette), texte à droite */
+#pourquoi [data-r="two"] > [data-card]{ display:grid !important; grid-template-columns:minmax(0,640px) minmax(0,1fr); align-items:center; }
+#pourquoi [data-r="two"] > [data-card] img{ width:100% !important; height:auto !important; aspect-ratio:728/410; object-fit:cover; }
+#pourquoi [data-r="two"] > [data-card] > div{ padding:28px 36px !important; }
+#pourquoi [data-r="two"] > [data-card] h3{ font-size:28px !important; line-height:1.2 !important; }
+@media (max-width:860px){ #pourquoi [data-r="two"] > [data-card]{ grid-template-columns:1fr; } #pourquoi [data-r="two"] > [data-card] h3{ font-size:21px !important; } }
+/* titre du haut plus long : taille ajustée */
+#hero h1[data-r="h1"]{ font-size:clamp(34px,5vw,62px) !important; letter-spacing:-0.035em !important; }
