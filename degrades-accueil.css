@@ -71,3 +71,5 @@ html.fond-sombre #avis [data-avis-note] [data-btn], html.fond-sombre #avis [data
 #hero [data-live], #zone [data-live]{ margin-bottom:4px; }
 html.fond-sombre :is(#hero,#zone) [data-live] span:not(.pt){ color:#FFB88A !important; }
 @media (max-width:860px){ [data-r2="zone"]{ grid-template-columns:1fr !important; gap:28px !important; } #zone h2{ font-size:40px !important; } [data-zone]{ height:320px !important; } }
+/* carte TV seule : image en bandeau, pas un carré géant */
+#pourquoi [data-r="two"] > [data-card] video{ width:100% !important; height:440px !important; max-height:52vw; object-fit:cover; object-position:center 40%; }

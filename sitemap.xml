@@ -92,19 +92,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/secteurs/"/>
   </url>
   <url>
-    <loc>https://admova.fr/applications-partenaires/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/applications-partenaires/"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/applications-partenaires/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/applications-partenaires/"/>
-    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/applications-partenaires/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/applications-partenaires/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/applications-partenaires/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/applications-partenaires/"/>
-  </url>
-  <url>
     <loc>https://admova.fr/temoignages/</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -363,32 +350,6 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/campagne-reseau-franchises/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/campagne-reseau-franchises/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/campagne-reseau-franchises/"/>
-  </url>
-  <url>
-    <loc>https://admova.fr/publicite-interstitielle-mobile/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/publicite-interstitielle-mobile/"/>
-  </url>
-  <url>
-    <loc>https://admova.fr/ciblage-precis-publicite-mobile/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/ciblage-precis-publicite-mobile/"/>
   </url>
   <url>
     <loc>https://admova.fr/notoriete-locale-image-de-marque/</loc>
@@ -818,19 +779,6 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/en/faq/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/en/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/en/faq/"/>
-  </url>
-  <url>
-    <loc>https://admova.fr/brief-creatif-interstitiel/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://admova.fr/brief-creatif-interstitiel/"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://admova.fr/brief-creatif-interstitiel/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://admova.fr/brief-creatif-interstitiel/"/>
-    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://admova.fr/brief-creatif-interstitiel/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://admova.fr/brief-creatif-interstitiel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://admova.fr/brief-creatif-interstitiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://admova.fr/brief-creatif-interstitiel/"/>
   </url>
   <url>
     <loc>https://admova.fr/tf1-business-partners/</loc>

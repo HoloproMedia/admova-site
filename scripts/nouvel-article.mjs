@@ -41,13 +41,13 @@ const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août'
 const DATE_FR = `${today.getUTCDate()} ${MOIS[today.getUTCMonth()]} ${today.getUTCFullYear()}`;
 
 const FAITS_ADMOVA = `
-- Admova est une régie publicitaire mobile et TV connectée géolocalisée, marque du groupe HOLOPRO Média (Chambéry), fondée en 2019.
-- Publicité plein écran (interstitiel 9:16) dans plus de 1 600 applications mobiles (Leboncoin, Vinted, L'Équipe…).
+- Admova est une régie publicitaire TV connectée géolocalisée, marque du groupe HOLOPRO Média (Chambéry), fondée en 2019. Accroche : « Votre entreprise à la télé. Sur TF1+, M6+ et en streaming. »
+- IMPORTANT : Admova ne fait plus de publicité sur mobile ni dans les applications. Ne jamais parler de mobile, de smartphone, d'applications, de format interstitiel ou de plein écran mobile.
 - TV connectée : replay de TF1, M6, W9 et chaînes gratuites en streaming (Molotov, Samsung TV Plus, Pluto TV, Rakuten TV).
-- Ciblage GPS au mètre près autour de chaque point de vente ; aucune impression hors zone.
+- Diffusion limitée aux foyers de la zone choisie autour de chaque point de vente (commune, quartier ou rayon) ; aucun spot diffusé hors zone. Ne pas promettre une précision « au mètre près ».
 - 500 campagnes lancées, plus de 120 enseignes clientes (KFC, McDonald's, Burger King, E.Leclerc, BMW, AXA).
-- Création du visuel incluse, mise en ligne en 48 h. Couverture : France, États-Unis, Royaume-Uni, Canada, Belgique, Suisse, Luxembourg, Espagne, Italie, Émirats arabes unis.
-- Prix : campagnes à partir de 300 € par mois, création du visuel incluse.
+- Création du spot incluse, mise en ligne en 48 h. Couverture : France, États-Unis, Royaume-Uni, Canada, Belgique, Suisse, Luxembourg, Espagne, Italie, Émirats arabes unis.
+- Prix : campagnes à partir de 300 € par mois, création du spot incluse.
 - Admova a rejoint le programme TF1 Business Partners de TF1 PUB (déc. 2026) : diffusion des spots vidéo des PME sur TF1+, ciblés par ville, via la plateforme TF1 AdManager. Page : https://admova.fr/tf1-business-partners/
 - TF1+ est la 1re plateforme de streaming gratuite en France ; 2 Français sur 3 la regardent chaque mois (Médiamétrie, Restit TV, janvier-juin 2026). Formats : pré-roll et mid-roll, non désactivables.
 - TF1 AdManager (TF1 PUB, lancé en 2026) : ticket d'entrée annoncé à 1 000 € par campagne (source : TF1 PUB / CB News).
