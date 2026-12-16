@@ -19,7 +19,7 @@
     var io=('IntersectionObserver' in window)? new IntersectionObserver(function(es){ es.forEach(function(en){
       if(!en.isIntersecting) return; io.unobserve(en.target); compte(en.target); }); },{threshold:.4}) : null;
     function compte(el){
-      var fin=parseFloat(el.getAttribute('data-count')), suf=el.getAttribute('data-suf')||'', dec=(el.getAttribute('data-count').split('.')[1]||'').length;
+      var fin=parseFloat(el.getAttribute('data-compte')), suf=el.getAttribute('data-suf')||'', dec=(el.getAttribute('data-compte').split('.')[1]||'').length;
       if(calme){ el.textContent=fmt(fin,dec)+suf; return; }
       var t0=null, d=1600;
       function pas(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/d), e=1-Math.pow(1-k,4); el.textContent=fmt(fin*e,dec)+suf; if(k<1) requestAnimationFrame(pas); }
@@ -28,7 +28,7 @@
     function fmt(v,dec){ return dec? v.toFixed(dec).replace('.',',') : Math.round(v).toLocaleString('fr-FR').replace(/ /g,' '); }
 
     function scan(){
-      document.querySelectorAll('[data-count]:not([data-vu])').forEach(function(el){ el.setAttribute('data-vu',''); if(io) io.observe(el); else compte(el); });
+      document.querySelectorAll('[data-compte]:not([data-vu])').forEach(function(el){ el.setAttribute('data-vu',''); if(io) io.observe(el); else compte(el); });
       document.querySelectorAll('[data-btn="solid"]:not([data-shine])').forEach(function(b){ b.setAttribute('data-shine',''); var s=document.createElement('span'); s.className='ad-shine'; s.setAttribute('aria-hidden','true'); b.appendChild(s); });
       // cascade : chaque carte d'une même grille apparaît un peu après la précédente
       document.querySelectorAll('[data-reveal][data-card]:not([data-casc])').forEach(function(c){
