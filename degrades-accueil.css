@@ -27,7 +27,7 @@ body:has(#fond-accueil){ background:transparent !important; }
 #fond-accueil i, #fond-accueil b{ position:absolute; display:block; border-radius:50%; }
 #fond-accueil .c1{ width:70vmax; height:70vmax; left:-20vmax; top:-25vmax; background:radial-gradient(closest-side, rgba(255,170,110,.30), transparent); }
 #fond-accueil .c2{ width:60vmax; height:60vmax; right:-20vmax; bottom:-25vmax; background:radial-gradient(closest-side, rgba(245,158,11,.18), transparent); }
-#fond-accueil .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity .9s cubic-bezier(.4,0,.2,1); will-change:opacity; }
+#fond-accueil .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity 1.8s cubic-bezier(.45,0,.25,1); will-change:opacity; }
 #fond-accueil .o1{ width:62vmax; height:62vmax; left:-18vmax; top:-22vmax; background:radial-gradient(closest-side, rgba(255,140,80,.55), rgba(255,90,43,.22) 55%, transparent); }
 #fond-accueil .o2{ width:58vmax; height:58vmax; right:-20vmax; top:-6vmax; background:radial-gradient(closest-side, rgba(255,190,90,.38), rgba(232,130,40,.14) 55%, transparent); }
 #fond-accueil .o3{ width:70vmax; height:70vmax; left:22vw; bottom:-38vmax; background:radial-gradient(closest-side, rgba(200,80,20,.55), rgba(150,50,10,.22) 55%, transparent); }
@@ -39,7 +39,7 @@ body:has(#fond-accueil){ background:transparent !important; }
 #avis{ padding-top:180px !important; padding-bottom:200px !important; }
 #avis + section{ padding-top:60px !important; }
 /* textes clairs : basculent en fondu avec le fond */
-:is(#hero,#preuve,#diffusion,#avis) :is(h1,h2,h3,p,span,[data-ktag],[data-kword]){ transition:color .6s ease, -webkit-text-stroke-color .6s ease; }
+:is(#hero,#preuve,#diffusion,#avis) :is(h1,h2,h3,p,span,[data-ktag],[data-kword]){ transition:color 1.4s ease, -webkit-text-stroke-color 1.4s ease, background-color 1.4s ease; }
 
 /* décor d'origine du hero masqué (remplacé par les halos) */
 #hero [data-herobg]{ display:none !important; }
