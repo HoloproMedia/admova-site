@@ -1,0 +1,11 @@
+/* Accueil : un dégradé par section, qui s'enchaînent sans rupture */
+#hero      { background:linear-gradient(180deg, rgba(255,250,246,0) 0%, rgba(255,241,230,.9) 100%) !important; }
+#preuve    { background:linear-gradient(180deg, rgba(255,241,230,.9) 0%, rgba(253,232,218,.92) 100%) !important; }
+#diffusion { background:linear-gradient(180deg, rgba(253,232,218,.92) 0%, rgba(252,222,203,.92) 100%) !important; }
+#etapes    { background:linear-gradient(180deg, rgba(252,222,203,.92) 0%, rgba(255,246,238,.94) 100%) !important; }
+#pourquoi  { background:radial-gradient(70% 60% at 85% 40%, rgba(216,90,26,.16), transparent 70%), linear-gradient(180deg, rgba(255,246,238,.94) 0%, rgba(249,217,196,.94) 100%) !important; }
+#tf1       { background:linear-gradient(180deg, rgba(249,217,196,.94) 0%, rgba(253,237,226,.94) 100%) !important; }
+#pourqui   { background:linear-gradient(180deg, rgba(253,237,226,.94) 0%, rgba(255,248,242,.95) 100%) !important; }
+#avis      { background:radial-gradient(60% 50% at 15% 60%, rgba(216,90,26,.12), transparent 70%), linear-gradient(180deg, rgba(255,248,242,.95) 0%, rgba(252,227,211,.94) 100%) !important; }
+#avis + section, section:has(+ #contact) { background:linear-gradient(180deg, rgba(252,227,211,.94) 0%, rgba(251,215,192,.94) 100%) !important; }
+#contact   { background:radial-gradient(60% 55% at 50% 45%, rgba(216,90,26,.18), transparent 70%), linear-gradient(180deg, rgba(251,215,192,.94) 0%, rgba(255,250,246,1) 100%) !important; }
