@@ -30,12 +30,12 @@ body:has(#fond-accueil){ background:transparent !important; }
 #fond-accueil .o1{ width:62vmax; height:62vmax; left:-18vmax; top:-22vmax; background:radial-gradient(closest-side, rgba(255,140,80,.55), rgba(255,90,43,.22) 55%, transparent); }
 #fond-accueil .o2{ width:58vmax; height:58vmax; right:-20vmax; top:-6vmax; background:radial-gradient(closest-side, rgba(255,190,90,.38), rgba(232,130,40,.14) 55%, transparent); }
 #fond-accueil .o3{ width:70vmax; height:70vmax; left:22vw; bottom:-38vmax; background:radial-gradient(closest-side, rgba(200,80,20,.55), rgba(150,50,10,.22) 55%, transparent); }
-:is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#avis,#avis + section,#contact){ background:transparent !important; }
+:is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#zone,#avis,#avis + section,#contact){ background:transparent !important; }
 /* plus d'air aux changements sombre/clair, pour que le fondu se fasse sur du vide */
 #diffusion{ padding-bottom:200px !important; }
 #etapes{ padding-top:180px !important; }
 #pourqui{ padding-bottom:180px !important; }
-#avis{ padding-top:180px !important; padding-bottom:200px !important; }
+#avis{ padding-top:90px !important; padding-bottom:200px !important; }
 #avis + section{ padding-top:60px !important; }
 
 /* décor d'origine du hero masqué (remplacé par les halos) */
@@ -68,3 +68,6 @@ html.fond-sombre #avis [data-avis-note] [data-btn], html.fond-sombre #avis [data
 #avis [data-avis-defile] figure{ background:rgba(255,253,251,.94) !important; border-color:rgba(255,255,255,.6) !important; }
 /* cartes des sections claires : presque opaques, lisibles pendant le fondu vers le sombre */
 :is(#etapes,#pourquoi,#tf1,#pourqui,#contact) :is([data-card],[data-contact],[style*="background:#ffffff"]){ background:rgba(255,252,248,.93) !important; }
+#hero [data-live], #zone [data-live]{ margin-bottom:4px; }
+html.fond-sombre :is(#hero,#zone) [data-live] span:not(.pt){ color:#FFB88A !important; }
+@media (max-width:860px){ [data-r2="zone"]{ grid-template-columns:1fr !important; gap:28px !important; } #zone h2{ font-size:40px !important; } [data-zone]{ height:320px !important; } }
