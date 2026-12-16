@@ -101,6 +101,6 @@ html.fond-sombre :is(#hero,#zone) [data-live] span:not(.pt){ color:#FFB88A !impo
   #hero [data-heromediawrap] [data-partners]{ margin-top:18px; }
 }
 /* miniature de la vidéo : le bouton lecture se place exactement sur celui de l'écran TV de l'affiche */
-#hero [data-vidbig]{ left:75.3% !important; top:45.6% !important; width:7.9% !important; height:auto !important; aspect-ratio:1; min-width:34px;
+#hero [data-vidbig]{ left:50% !important; top:50% !important; width:7.9% !important; height:auto !important; aspect-ratio:1; min-width:34px;
   background:rgba(255,255,255,.12) !important; border-color:rgba(255,255,255,.9) !important; box-shadow:0 0 0 0 rgba(255,138,76,.5) !important; animation:adLive 2.2s ease-out infinite; }
 #hero [data-vidbig] svg{ width:38%; height:auto; }
