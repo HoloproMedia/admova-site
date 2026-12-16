@@ -133,6 +133,7 @@
     });
     document.body.appendChild(b);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showBanner);
-  else showBanner();
+  /* Bandeau retiré à l'ouverture du site (16/12/2026, demande d'Admova) :
+     il ne s'affiche plus que via le lien « Gérer les cookies » du pied de page.
+     Sans choix du visiteur, le pixel reste en mode « sans consentement ». */
 })();
