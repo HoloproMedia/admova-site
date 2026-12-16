@@ -40,12 +40,12 @@
 [data-live] .pt{ width:8px; height:8px; border-radius:50%; background:#FF8A4C; animation:adLive 2s ease-out infinite; flex:none; }
 
 /* 7. Chiffres clés qui défilent jusqu'à leur valeur */
-[data-chiffres]{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px 28px; width:100%; max-width:860px; margin-top:18px; }
+[data-chiffres]{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px 28px; width:100%; max-width:660px; margin-top:18px; }
 [data-chiffres] > div{ background:none !important; border:0 !important; display:flex; flex-direction:column; align-items:center; gap:4px; }
 [data-chiffres] b{ font-size:40px; font-weight:800; letter-spacing:-1.5px; line-height:1; background:var(--grad-dk,linear-gradient(100deg,#FFC46B,#FF8A4C,#E8552A));
   -webkit-background-clip:text; background-clip:text; color:transparent; font-variant-numeric:tabular-nums; }
 [data-chiffres] span{ font-size:13px; line-height:1.4; text-align:center; }
-@media (max-width:720px){ [data-chiffres]{ grid-template-columns:repeat(2,minmax(0,1fr)); } [data-chiffres] b{ font-size:32px; } }
+@media (max-width:720px){ [data-chiffres]{ gap:8px 12px; } [data-chiffres] b{ font-size:30px; } [data-chiffres] span{ font-size:12px; } }
 
 /* 8. Apparition en cascade des cartes d'une même grille */
 [data-reveal][data-card]{ transition-delay:calc(var(--d,0ms) + var(--cascade,0ms)) !important; }
