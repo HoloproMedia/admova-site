@@ -74,3 +74,5 @@ html.fond-sombre #avis [data-avis-note] p, html.fond-sombre #avis [data-avis-not
 html.fond-sombre #avis [data-avis-note] [data-btn], html.fond-sombre #avis [data-avis-note] a{ color:#fff !important; }
 /* cartes d'avis : restent claires et lisibles sur le fond sombre */
 #avis [data-avis-defile] figure{ background:rgba(255,253,251,.94) !important; border-color:rgba(255,255,255,.6) !important; }
+/* cartes des sections claires : presque opaques, lisibles pendant le fondu vers le sombre */
+:is(#etapes,#pourquoi,#tf1,#pourqui,#contact) :is([data-card],[data-contact],[style*="background:#ffffff"]){ background:rgba(255,252,248,.93) !important; }
