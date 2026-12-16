@@ -28,15 +28,23 @@
 /publicite-mobile-fast-food-bordeaux          /publicite-geolocalisee-bordeaux/     301
 /publicite-mobile-restauration                /secteur-restauration/                301
 /publicite-mobile-boulangerie                 /secteur-restauration/                301
-/pourquoi-linterstitiel                       /publicite-interstitielle-mobile/     301
+/pourquoi-linterstitiel                       /publicite-tv-connectee-pme/          301
 /guides/publicite-mobile-restauration         /secteur-restauration/                301
 /guides/combien-coute-publicite-mobile-restaurant  /publicite-geolocalisee-restaurant/  301
 /guides/*                                     /ressources/                          301
 # Liens de modèle mal lus par Google (export Search Console du 10/12/2026) : page inexistante, à oublier
 /%7B%7B*                                      /404/index.html                       410
-/applications-partenaires/%7B%7B*             /404/index.html                       410
 /{{*                                          /404/index.html                       410
-/applications-partenaires/{{*                 /404/index.html                       410
 /data/*            /404/index.html   404!
 /scripts/*         /404/index.html   404!
+# Pages mobile retirées (déc. 2026) : redirigées vers les pages TV
+/publicite-interstitielle-mobile/*  /publicite-tv-connectee-pme/  301!
+/publicite-interstitielle-mobile  /publicite-tv-connectee-pme/  301!
+/applications-partenaires/*  /notre-solution/  301!
+/applications-partenaires  /notre-solution/  301!
+/ciblage-precis-publicite-mobile/*  /geofencing-geociblage-geolocalisation/  301!
+/ciblage-precis-publicite-mobile  /geofencing-geociblage-geolocalisation/  301!
+/brief-creatif-interstitiel/*  /comment-ca-marche/  301!
+/brief-creatif-interstitiel  /comment-ca-marche/  301!
+
 /*                 /404/index.html   404
