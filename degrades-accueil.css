@@ -15,7 +15,6 @@
   background-image:var(--grad-lt) !important; background-size:100% 100% !important; background-position:0 0 !important;
   -webkit-background-clip:text; background-clip:text; padding:0 .08em 0 0; animation:none !important;
 }
-html.fond-sombre :is(#hero,#preuve,#diffusion,#avis) [data-kmark]{ background-image:var(--grad-dk) !important; }
 
 /* ---------- fond : un seul calque fixe derrière toute la page (comme ScaleCity) ----------
    La couche sombre apparaît / disparaît en fondu selon la section affichée (fond-accueil.js).
@@ -27,7 +26,7 @@ body:has(#fond-accueil){ background:transparent !important; }
 #fond-accueil i, #fond-accueil b{ position:absolute; display:block; border-radius:50%; }
 #fond-accueil .c1{ width:70vmax; height:70vmax; left:-20vmax; top:-25vmax; background:radial-gradient(closest-side, rgba(255,170,110,.30), transparent); }
 #fond-accueil .c2{ width:60vmax; height:60vmax; right:-20vmax; bottom:-25vmax; background:radial-gradient(closest-side, rgba(245,158,11,.18), transparent); }
-#fond-accueil .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity 1.8s cubic-bezier(.45,0,.25,1); will-change:opacity; }
+#fond-accueil .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity var(--fondu,1.8s cubic-bezier(.7,0,.3,1)); will-change:opacity; }
 #fond-accueil .o1{ width:62vmax; height:62vmax; left:-18vmax; top:-22vmax; background:radial-gradient(closest-side, rgba(255,140,80,.55), rgba(255,90,43,.22) 55%, transparent); }
 #fond-accueil .o2{ width:58vmax; height:58vmax; right:-20vmax; top:-6vmax; background:radial-gradient(closest-side, rgba(255,190,90,.38), rgba(232,130,40,.14) 55%, transparent); }
 #fond-accueil .o3{ width:70vmax; height:70vmax; left:22vw; bottom:-38vmax; background:radial-gradient(closest-side, rgba(200,80,20,.55), rgba(150,50,10,.22) 55%, transparent); }
@@ -38,21 +37,14 @@ body:has(#fond-accueil){ background:transparent !important; }
 #pourqui{ padding-bottom:180px !important; }
 #avis{ padding-top:180px !important; padding-bottom:200px !important; }
 #avis + section{ padding-top:60px !important; }
-/* textes clairs : basculent en fondu avec le fond */
-:is(#hero,#preuve,#diffusion,#avis) :is(h1,h2,h3,p,span,[data-ktag],[data-kword]){ transition:color 1.4s ease, -webkit-text-stroke-color 1.4s ease, background-color 1.4s ease; }
 
 /* décor d'origine du hero masqué (remplacé par les halos) */
 #hero [data-herobg]{ display:none !important; }
 
-/* textes dans les sections sombres */
-html.fond-sombre :is(#hero,#preuve,#diffusion,#avis) :is(h1,h2,h3,[data-ktag],[data-kword]){ color:#F7F2EC !important; }
-html.fond-sombre :is(#hero,#preuve,#diffusion,#avis) [style*="color:#0A0A0A"],
-html.fond-sombre :is(#hero,#preuve,#diffusion,#avis) [style*="color:#141413"]{ color:#F7F2EC !important; }
-html.fond-sombre :is(#hero,#preuve,#diffusion,#avis) :is([style*="color:#5B6371"],[style*="color:#4B5563"],[style*="color:#3A414C"],[style*="color:#374151"],[style*="color:#5A5A5A"],[style*="color:#807D75"],[style*="color:#9CA3AF"]){ color:rgba(247,242,236,.76) !important; }
 html.fond-sombre #diffusion [data-kword]{ color:transparent !important; -webkit-text-stroke-color:rgba(247,242,236,.85) !important; }
 html.fond-sombre #diffusion [data-kstyle="fill"] [data-kword]{ color:#F7F2EC !important; -webkit-text-stroke-color:transparent !important; }
 html.fond-sombre #diffusion [data-kword]:hover{ color:#FF8A4C !important; -webkit-text-stroke-color:#FF8A4C !important; }
-html.fond-sombre #preuve :is(a,span,p){ color:rgba(247,242,236,.62); }
+html.fond-sombre #preuve :is(a,span,p){ color:rgba(251,247,242,.72); }
 
 /* cartes blanches dans le sombre -> verre fumé */
 html.fond-sombre :is(#hero,#diffusion) [style*="background:#ffffff"]:not(#hero){
@@ -62,7 +54,7 @@ html.fond-sombre #avis [data-avis-defile] *{ border-color:rgba(255,255,255,.10);
 
 /* logos partenaires en blanc sur fond sombre */
 html.fond-sombre #hero [data-partners] img:is([src*="canal-plus"],[src*="disney-plus"],[src*="m6-plus"]){ filter:brightness(0) invert(1); opacity:.9; }
-html.fond-sombre #hero [data-partners] p{ color:rgba(247,242,236,.55) !important; }
+html.fond-sombre #hero [data-partners] p{ color:rgba(251,247,242,.72) !important; }
 /* bouton principal du hero : dégradé orange plein, comme le CTA de ScaleCity */
 #hero [data-btn="solid"]{ background:linear-gradient(100deg,#FF8A4C 0%,#E8552A 55%,#B8480F 100%) !important; color:#fff !important;
   box-shadow:0 10px 30px -8px rgba(232,85,42,.6), inset 0 1px 0 rgba(255,255,255,.25) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; border:0 !important; }
@@ -70,7 +62,7 @@ html.fond-sombre #hero [data-partners] p{ color:rgba(247,242,236,.55) !important
 /* barre « 5,0 » des avis lisible sur fond sombre */
 html.fond-sombre #avis [data-card]:not([data-avis-defile] *){ background:rgba(255,255,255,.06) !important; border-color:rgba(255,255,255,.12) !important; }
 html.fond-sombre #avis [data-avis-note], html.fond-sombre #avis [data-avis-note] *{ color:#F7F2EC !important; }
-html.fond-sombre #avis [data-avis-note] p, html.fond-sombre #avis [data-avis-note] span span{ color:rgba(247,242,236,.76) !important; }
+html.fond-sombre #avis [data-avis-note] p, html.fond-sombre #avis [data-avis-note] span span{ color:rgba(251,247,242,.84) !important; }
 html.fond-sombre #avis [data-avis-note] [data-btn], html.fond-sombre #avis [data-avis-note] a{ color:#fff !important; }
 /* cartes d'avis : restent claires et lisibles sur le fond sombre */
 #avis [data-avis-defile] figure{ background:rgba(255,253,251,.94) !important; border-color:rgba(255,255,255,.6) !important; }

@@ -14,6 +14,7 @@
         var r=secs[i].getBoundingClientRect();
         if(r.top<=ligne && r.bottom>ligne){ v = SOMBRES.indexOf(secs[i].id)>-1 ? 1 : 0; break; }
       }
+      for(var k=0;k<secs.length;k++){ if(!secs[k].hasAttribute('data-fond')) secs[k].setAttribute('data-fond', SOMBRES.indexOf(secs[k].id)>-1?'sombre':'clair'); }
       calque.style.setProperty('--sombre', v);
       document.documentElement.classList.toggle('fond-sombre', v===1);
     }
