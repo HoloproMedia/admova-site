@@ -1,0 +1,27 @@
+/* Lisibilité pendant les fondus (toutes les pages, accueil compris).
+   Principe : la couleur des textes suit le FOND, pas la section. Quand le fond est sombre (html.fond-sombre),
+   tous les textes posés directement sur le fond passent en clair, y compris ceux d'une section claire
+   qui entre ou sort de l'écran ; les « îlots » opaques (cartes, encarts, formulaires, avis) gardent leurs couleurs.
+   Textes et fond changent à la même vitesse et avec la même courbe. */
+:root{ --fondu:1.8s cubic-bezier(.7,0,.3,1); --txt-clair:#FBF7F2; --txt-doux:rgba(251,247,242,.84); }
+
+section :is(h1,h2,h3,h4,p,span,a,li,td,th,nav,strong,b,em,small,figcaption,div,[data-kword]){
+  transition:color var(--fondu), -webkit-text-stroke-color var(--fondu), border-color var(--fondu); }
+section [data-kmark]{ transition:filter var(--fondu); }
+
+/* titres */
+html.fond-sombre section :is(h1,h2,h3,h4,[data-ktag]):not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ color:var(--txt-clair) !important; }
+/* textes foncés en dur dans le code */
+html.fond-sombre section :is([style*="color:#0A0A0A"],[style*="color: rgb(10, 10, 10)"],[style*="color:#141413"],[style*="color: rgb(20, 20, 19)"],[style*="color:#111111"],[style*="color: rgb(17, 17, 17)"]):not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ color:var(--txt-clair) !important; }
+/* textes gris */
+html.fond-sombre section :is([style*="color:#5B6371"],[style*="color: rgb(91, 99, 113)"],[style*="color:#4B5563"],[style*="color: rgb(75, 85, 99)"],[style*="color:#3A414C"],[style*="color: rgb(58, 65, 76)"],[style*="color:#374151"],[style*="color: rgb(55, 65, 81)"],[style*="color:#5A5A5A"],[style*="color: rgb(90, 90, 90)"],[style*="color:#807D75"],[style*="color: rgb(128, 125, 117)"],[style*="color:#9CA3AF"],[style*="color: rgb(156, 163, 175)"],[style*="color:#6B7280"],[style*="color: rgb(107, 114, 128)"]):not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ color:var(--txt-doux) !important; }
+html.fond-sombre section :is(p,li,td,th,small,figcaption,nav,nav a):not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ color:var(--txt-doux); }
+html.fond-sombre section [style*="border-top:1px solid #EFF0F2"]{ border-top-color:rgba(255,255,255,.14) !important; }
+/* mots-clés : dégradé plus lumineux sur fond sombre */
+html.fond-sombre section [data-kmark]:not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ background-image:var(--grad-dk) !important; }
+
+/* confort de lecture */
+section p{ text-wrap:pretty; }
+section :is(h1,h2){ text-wrap:balance; }
+html.fond-sombre section p:not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ -webkit-font-smoothing:antialiased; }
+html.fond-sombre :is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#avis) [data-kmark]{ background-image:var(--grad-dk) !important; }
