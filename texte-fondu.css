@@ -24,4 +24,4 @@ html.fond-sombre section [data-kmark]:not([data-fond="clair"] :is([data-card],[d
 section p{ text-wrap:pretty; }
 section :is(h1,h2){ text-wrap:balance; }
 html.fond-sombre section p:not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ -webkit-font-smoothing:antialiased; }
-html.fond-sombre :is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#avis) [data-kmark]{ background-image:var(--grad-dk) !important; }
+html.fond-sombre :is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#zone,#avis) [data-kmark]{ background-image:var(--grad-dk) !important; }
