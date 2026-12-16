@@ -1,11 +1,85 @@
-/* Accueil : un dégradé par section, qui s'enchaînent sans rupture */
-#hero      { background:linear-gradient(180deg, rgba(255,250,246,0) 0%, rgba(255,241,230,.9) 100%) !important; }
-#preuve    { background:linear-gradient(180deg, rgba(255,241,230,.9) 0%, rgba(253,232,218,.92) 100%) !important; }
-#diffusion { background:linear-gradient(180deg, rgba(253,232,218,.92) 0%, rgba(252,222,203,.92) 100%) !important; }
-#etapes    { background:linear-gradient(180deg, rgba(252,222,203,.92) 0%, rgba(255,246,238,.94) 100%) !important; }
-#pourquoi  { background:radial-gradient(70% 60% at 85% 40%, rgba(216,90,26,.16), transparent 70%), linear-gradient(180deg, rgba(255,246,238,.94) 0%, rgba(249,217,196,.94) 100%) !important; }
-#tf1       { background:linear-gradient(180deg, rgba(249,217,196,.94) 0%, rgba(253,237,226,.94) 100%) !important; }
-#pourqui   { background:linear-gradient(180deg, rgba(253,237,226,.94) 0%, rgba(255,248,242,.95) 100%) !important; }
-#avis      { background:radial-gradient(60% 50% at 15% 60%, rgba(216,90,26,.12), transparent 70%), linear-gradient(180deg, rgba(255,248,242,.95) 0%, rgba(252,227,211,.94) 100%) !important; }
-#avis + section, section:has(+ #contact) { background:linear-gradient(180deg, rgba(252,227,211,.94) 0%, rgba(251,215,192,.94) 100%) !important; }
-#contact   { background:radial-gradient(60% 55% at 50% 45%, rgba(216,90,26,.18), transparent 70%), linear-gradient(180deg, rgba(251,215,192,.94) 0%, rgba(255,250,246,1) 100%) !important; }
+/* Accueil — DA inspirée de scalecity.fr, en couleurs Admova :
+   sections sombres (noir chaud + halos orange/ambre/braise) en alternance avec des sections crème,
+   mots-clés en dégradé italique, transitions douces. */
+
+:root{
+  --dk:#0E0B0A; --dk2:#16110F;
+  --cream:#FBF4EC; --cream2:#F7ECE1;
+  --grad-dk:linear-gradient(100deg,#FFC46B 0%,#FF8A4C 50%,#E8552A 100%);
+  --grad-lt:linear-gradient(100deg,#F59E0B 0%,#E8682A 50%,#B8480F 100%);
+}
+
+/* ---------- mots-clés : dégradé italique ---------- */
+#hero [data-kmark], #preuve ~ section [data-kmark]{
+  font-style:italic; color:transparent !important;
+  background-image:var(--grad-lt) !important; background-size:100% 100% !important; background-position:0 0 !important;
+  -webkit-background-clip:text; background-clip:text; padding:0 .08em 0 0; animation:none !important;
+}
+#hero [data-kmark], #diffusion [data-kmark], #avis [data-kmark]{ background-image:var(--grad-dk) !important; }
+
+/* ---------- sections crème (claires) ---------- */
+#etapes, #pourquoi, #tf1, #pourqui, #avis + section, #contact{
+  background-color:var(--cream) !important; background-repeat:no-repeat !important;
+}
+#etapes  { background-image:radial-gradient(40% 50% at 100% 0%, rgba(255,138,76,.14), transparent 70%) !important; }
+#pourquoi{ background-image:radial-gradient(45% 55% at 0% 60%, rgba(245,158,11,.12), transparent 70%) !important; }
+#pourqui { background-image:radial-gradient(45% 55% at 100% 70%, rgba(232,104,42,.12), transparent 70%) !important; }
+#contact { background-image:radial-gradient(50% 60% at 50% 100%, rgba(255,138,76,.16), transparent 70%) !important; }
+
+/* ---------- sections sombres ---------- */
+#hero, #preuve, #diffusion, #avis{
+  background-color:var(--dk) !important; background-repeat:no-repeat !important; color:#F4EEE8;
+}
+#hero{ background-image:
+  radial-gradient(38% 55% at 8% 12%, rgba(255,122,61,.42), transparent 70%),
+  radial-gradient(34% 50% at 92% 8%, rgba(255,181,71,.26), transparent 70%),
+  radial-gradient(45% 55% at 70% 72%, rgba(184,72,15,.42), transparent 72%) !important; }
+#preuve{ background-image:radial-gradient(50% 120% at 50% 100%, rgba(255,122,61,.10), transparent 70%) !important; padding-top:24px !important; }
+#diffusion{ background-image:
+  radial-gradient(40% 45% at 0% 30%, rgba(255,122,61,.30), transparent 70%),
+  radial-gradient(35% 45% at 100% 75%, rgba(255,181,71,.20), transparent 70%) !important; }
+#avis{ background-image:
+  radial-gradient(40% 50% at 12% 40%, rgba(255,122,61,.28), transparent 70%),
+  radial-gradient(35% 45% at 92% 80%, rgba(184,72,15,.38), transparent 70%) !important; padding-bottom:150px !important; }
+
+/* fondus entre sombre et clair (pas de coupure nette) */
+#preuve{ position:relative; }
+#avis::after{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:90px; pointer-events:none;
+  background:linear-gradient(180deg, rgba(14,11,10,0), var(--cream)); }
+#diffusion::before{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:120px; pointer-events:none; z-index:0;
+  background:linear-gradient(180deg, rgba(14,11,10,0), var(--cream)); }
+#avis{ position:relative; }
+#diffusion > *, #avis > *, #preuve > *{ position:relative; z-index:1; }
+
+/* décor d'origine du hero masqué (remplacé par les halos) */
+#hero [data-herobg]{ display:none !important; }
+
+/* textes dans les sections sombres */
+:is(#hero,#preuve,#diffusion,#avis) :is(h1,h2,h3,[data-ktag],[data-kword]){ color:#F7F2EC !important; }
+:is(#hero,#preuve,#diffusion,#avis) [style*="color:#0A0A0A"],
+:is(#hero,#preuve,#diffusion,#avis) [style*="color:#141413"]{ color:#F7F2EC !important; }
+:is(#hero,#preuve,#diffusion,#avis) :is([style*="color:#5B6371"],[style*="color:#4B5563"],[style*="color:#3A414C"],[style*="color:#374151"],[style*="color:#5A5A5A"],[style*="color:#807D75"],[style*="color:#9CA3AF"]){ color:rgba(247,242,236,.66) !important; }
+#diffusion [data-kword]{ color:transparent !important; -webkit-text-stroke-color:rgba(247,242,236,.85) !important; }
+#diffusion [data-kstyle="fill"] [data-kword]{ color:#F7F2EC !important; -webkit-text-stroke-color:transparent !important; }
+#diffusion [data-kword]:hover{ color:#FF8A4C !important; -webkit-text-stroke-color:#FF8A4C !important; }
+#preuve a, #preuve span, #preuve p{ color:rgba(247,242,236,.62); }
+
+/* cartes blanches dans le sombre -> verre fumé */
+:is(#hero,#diffusion,#avis) [style*="background:#ffffff"]:not(#hero),
+#avis [data-avis-defile] > * > *{
+  background:rgba(255,255,255,.05) !important; border-color:rgba(255,255,255,.10) !important;
+}
+#avis [data-avis-defile] *{ border-color:rgba(255,255,255,.10); }
+
+/* logos partenaires en blanc sur fond sombre */
+#hero [data-partners] img:is([src*="canal-plus"],[src*="disney-plus"],[src*="m6-plus"]){ filter:brightness(0) invert(1); opacity:.9; }
+#hero [data-partners] p{ color:rgba(247,242,236,.55) !important; }
+/* bouton principal du hero : dégradé orange plein, comme le CTA de ScaleCity */
+#hero [data-btn="solid"]{ background:linear-gradient(100deg,#FF8A4C 0%,#E8552A 55%,#B8480F 100%) !important; color:#fff !important;
+  box-shadow:0 10px 30px -8px rgba(232,85,42,.6), inset 0 1px 0 rgba(255,255,255,.25) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; border:0 !important; }
+#hero [data-btn="solid"]::before, #hero [data-btn="solid"]::after{ display:none !important; }
+/* barre « 5,0 » des avis lisible sur fond sombre */
+#avis [data-card]:not([data-avis-defile] *){ background:rgba(255,255,255,.06) !important; border-color:rgba(255,255,255,.12) !important; }
+#avis [data-avis-note], #avis [data-avis-note] *{ color:#F7F2EC !important; }
+#avis [data-avis-note] p, #avis [data-avis-note] span span{ color:rgba(247,242,236,.66) !important; }
+#avis [data-avis-note] [data-btn], #avis [data-avis-note] a{ color:#fff !important; }
