@@ -37,3 +37,9 @@ html.fond-sombre section[data-fond="sombre"] :is([data-geoblock],[data-contact],
 section[data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"]){
   background:rgba(255,252,248,.93) !important; }
 section[data-fond="clair"] :is([data-geoblock],[data-contact],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"]){ background:rgba(253,238,228,.95) !important; }
+/* fonds gris clairs (grilles, encadrés) dans une section sombre : passent en verre fumé, sinon texte clair sur fond clair */
+html.fond-sombre section[data-fond="sombre"] :is([style*="background:#EFF0F2"],[style*="background: #EFF0F2"],[style*="background: rgb(239, 240, 242)"],
+  [style*="background:#F1F2F4"],[style*="background: rgb(241, 242, 244)"],[style*="background:#F5F6F7"],[style*="background: rgb(245, 246, 247)"],
+  [style*="background:#F6F1E7"],[style*="background: rgb(246, 241, 231)"],[style*="background:#E5E7EB"],[style*="background: #E5E7EB"],[style*="background: rgb(229, 231, 235)"]){
+  background:rgba(255,255,255,.10) !important; border-color:rgba(255,255,255,.12) !important; }
+html.fond-sombre section[data-fond="sombre"] [style*="background:#EFF0F2"] > [style*="background:#ffffff"]{ background:rgba(14,11,10,.72) !important; }
