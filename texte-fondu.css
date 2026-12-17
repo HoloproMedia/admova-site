@@ -6,7 +6,11 @@
 :root{ --fondu:1.8s cubic-bezier(.7,0,.3,1); --txt-clair:#FBF7F2; --txt-doux:rgba(251,247,242,.84); }
 
 section :is(h1,h2,h3,h4,p,span,a,li,td,th,nav,strong,b,em,small,figcaption,div,[data-kword]){
-  transition:color var(--fondu), -webkit-text-stroke-color var(--fondu), border-color var(--fondu); }
+  /* retour vers un fond clair : le texte reste clair tant que le fond est encore foncé, puis fonce rapidement */
+  transition:color .45s ease var(--texte-delai,1.15s), -webkit-text-stroke-color .45s ease var(--texte-delai,1.15s), border-color .45s ease var(--texte-delai,1.15s); }
+/* passage vers un fond foncé : le texte s'éclaircit tout de suite → jamais de texte noir sur fond foncé */
+html.fond-sombre section :is(h1,h2,h3,h4,p,span,a,li,td,th,nav,strong,b,em,small,figcaption,div,[data-kword]){
+  transition:color .3s ease 0s, -webkit-text-stroke-color .3s ease 0s, border-color .3s ease 0s; }
 section [data-kmark]{ transition:filter var(--fondu); }
 
 /* titres */
@@ -25,3 +29,6 @@ section p{ text-wrap:pretty; }
 section :is(h1,h2){ text-wrap:balance; }
 html.fond-sombre section p:not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ -webkit-font-smoothing:antialiased; }
 html.fond-sombre :is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#zone,#avis) [data-kmark]{ background-image:var(--grad-dk) !important; }
+
+/* orange foncé (#B8480F / #D85A1A) sur fond foncé : passe en orange clair, lisible */
+html.fond-sombre section :is([style*="color:#B8480F"],[style*="color: rgb(184, 72, 15)"],[style*="color:#D85A1A"],[style*="color: rgb(216, 90, 26)"],[style*="color:#C2410C"]):not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ color:#FFB88A !important; }
