@@ -9,6 +9,16 @@
     function prog(){ raf=0; var h=document.documentElement.scrollHeight-innerHeight; bar.style.setProperty('--p', h>0? Math.min(1,scrollY/h):0); }
     addEventListener('scroll',function(){ if(!raf) raf=requestAnimationFrame(prog); },{passive:true}); prog();
 
+    // lueur orange qui suit la souris sur le fond de la page (suivi adouci)
+    if(window.matchMedia && matchMedia('(hover:hover)').matches && !calme){
+      var lu=document.createElement('div'); lu.id='ad-lueur'; lu.setAttribute('aria-hidden','true'); document.body.appendChild(lu);
+      var tx=innerWidth/2, ty=innerHeight/2, cx=tx, cy=ty, anim=0;
+      function suit(){ cx+=(tx-cx)*0.12; cy+=(ty-cy)*0.12; lu.style.setProperty('--lx',cx+'px'); lu.style.setProperty('--ly',cy+'px');
+        anim = (Math.abs(tx-cx)+Math.abs(ty-cy) > 0.5) ? requestAnimationFrame(suit) : 0; }
+      document.addEventListener('pointermove',function(e){ if(e.pointerType==='touch') return; tx=e.clientX; ty=e.clientY; lu.classList.add('on'); if(!anim) anim=requestAnimationFrame(suit); },{passive:true});
+      document.addEventListener('pointerleave',function(){ lu.classList.remove('on'); });
+      document.documentElement.addEventListener('mouseleave',function(){ lu.classList.remove('on'); });
+    }
     // halo qui suit la souris sur les cartes
     document.addEventListener('pointermove',function(e){
       var c=e.target.closest && e.target.closest('[data-card]'); if(!c) return;

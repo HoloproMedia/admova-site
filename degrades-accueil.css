@@ -26,11 +26,11 @@ body:has(#fond-accueil){ background:transparent !important; }
 #fond-accueil i, #fond-accueil b{ position:absolute; display:block; border-radius:50%; }
 #fond-accueil .c1{ width:70vmax; height:70vmax; left:-20vmax; top:-25vmax; background:radial-gradient(closest-side, rgba(255,170,110,.30), transparent); }
 #fond-accueil .c2{ width:60vmax; height:60vmax; right:-20vmax; bottom:-25vmax; background:radial-gradient(closest-side, rgba(245,158,11,.18), transparent); }
-#fond-accueil .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity var(--fondu,1.8s cubic-bezier(.7,0,.3,1)); will-change:opacity; }
+#fond-accueil .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity var(--fondu,2.6s cubic-bezier(.65,0,.35,1)); will-change:opacity; }
 #fond-accueil .o1{ width:62vmax; height:62vmax; left:-18vmax; top:-22vmax; background:radial-gradient(closest-side, rgba(255,140,80,.55), rgba(255,90,43,.22) 55%, transparent); }
 #fond-accueil .o2{ width:58vmax; height:58vmax; right:-20vmax; top:-6vmax; background:radial-gradient(closest-side, rgba(255,190,90,.38), rgba(232,130,40,.14) 55%, transparent); }
 #fond-accueil .o3{ width:70vmax; height:70vmax; left:22vw; bottom:-38vmax; background:radial-gradient(closest-side, rgba(200,80,20,.55), rgba(150,50,10,.22) 55%, transparent); }
-:is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#zone,#avis,#avis + section,#contact){ background:transparent !important; }
+:is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#stories,#zone,#avis,#avis + section,#contact){ background:transparent !important; }
 /* plus d'air aux changements sombre/clair, pour que le fondu se fasse sur du vide */
 #diffusion{ padding-bottom:200px !important; }
 #etapes{ padding-top:180px !important; }

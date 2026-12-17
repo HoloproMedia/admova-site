@@ -12,7 +12,7 @@ body:has(#fond-site)::before{ display:none !important; }
 #fond-site i{ position:absolute; display:block; border-radius:50%; }
 #fond-site .c1{ width:70vmax; height:70vmax; left:-20vmax; top:-25vmax; background:radial-gradient(closest-side, rgba(255,170,110,.30), transparent); }
 #fond-site .c2{ width:60vmax; height:60vmax; right:-20vmax; bottom:-25vmax; background:radial-gradient(closest-side, rgba(245,158,11,.18), transparent); }
-#fond-site .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity var(--fondu,1.8s cubic-bezier(.7,0,.3,1)); will-change:opacity; }
+#fond-site .sombre{ position:absolute; inset:0; background:var(--dk); opacity:var(--sombre,1); transition:opacity var(--fondu,2.6s cubic-bezier(.65,0,.35,1)); will-change:opacity; }
 #fond-site .o1{ width:62vmax; height:62vmax; left:-18vmax; top:-22vmax; background:radial-gradient(closest-side, rgba(255,140,80,.55), rgba(255,90,43,.22) 55%, transparent); }
 #fond-site .o2{ width:58vmax; height:58vmax; right:-20vmax; top:-6vmax; background:radial-gradient(closest-side, rgba(255,190,90,.38), rgba(232,130,40,.14) 55%, transparent); }
 #fond-site .o3{ width:70vmax; height:70vmax; left:22vw; bottom:-38vmax; background:radial-gradient(closest-side, rgba(200,80,20,.55), rgba(150,50,10,.22) 55%, transparent); }
