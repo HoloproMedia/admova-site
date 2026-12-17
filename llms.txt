@@ -135,6 +135,7 @@ Admova is a geotargeted connected TV advertising network: video spots on connect
 ## Ressources
 
 - [Ressources — guides et analyses](https://admova.fr/ressources/)
+- [TF1 AdManager, mode d’emploi pour les PME](https://admova.fr/tf1-admanager-pme/) : TF1 AdManager permet aux PME de diffuser des spots sur TF1+. Budget d’entrée, ciblage par ville et rôle d’un TF1 Business Partner : le point complet.
 - [Prix publicité TV PME en 2026 : ce que vous paierez vraiment](https://admova.fr/prix-publicite-tv-pme/) : Prix publicité TV PME en 2026 : TV classique, TV connectée, TF1+. Découvrez les budgets possibles et les facteurs qui font varier le coût d’une campagne.
 - [Publicité multi-sites : répartir son budget selon chaque magasin](https://admova.fr/publicite-multi-sites-budget-par-point-de-vente/) : Publicité multi-sites : croisez population, concurrence, panier moyen et saisonnalité pour répartir le budget entre vos magasins et piloter l’ensemble.
 - [Publicité géolocalisée à l’international : 10 pays couverts](https://admova.fr/publicite-geolocalisee-international/) : Diffusez vos campagnes géolocalisées en France, aux États-Unis, au Royaume-Uni, au Canada, en Belgique, en Suisse, au Luxembourg, en Espagne, en Italie et aux Émirats arabes unis.
