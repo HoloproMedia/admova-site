@@ -22,7 +22,18 @@ section { background:transparent !important; }
 [data-contact], div[style*="background:#FDF0E8"], div[style*="background: rgb(253, 240, 232)"] { background:linear-gradient(135deg, rgba(253,240,232,.62), rgba(255,255,255,.38)) !important;
   border:1px solid rgba(255,255,255,.75) !important; -webkit-backdrop-filter:blur(20px) saturate(160%); backdrop-filter:blur(20px) saturate(160%);
   box-shadow:0 30px 70px -40px rgba(184,72,15,.45), inset 0 1px 0 rgba(255,255,255,.85) !important; }
-[data-formcard] { background:rgba(255,255,255,.7) !important; -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,.9); }
+/* formulaire : le formulaire ScaleCity dessine déjà sa propre carte blanche → pas de deuxième cadre autour */
+[data-formcard] { overflow:hidden !important; border-radius:14px !important; background:#fff !important; border:0 !important; -webkit-backdrop-filter:none; backdrop-filter:none;
+  box-shadow:0 18px 44px -22px rgba(184,72,15,.38),0 2px 8px rgba(10,10,10,.06) !important; }
+/* on rogne la marge grise que le formulaire ajoute autour de sa carte */
+[data-formcard] iframe { display:block; margin:-24px -16px -26px !important; width:calc(100% + 32px) !important; max-width:none !important; }
+@media (max-width:767px){ [data-formcard] iframe { margin-top:-18px !important; } }
+@media (max-width:767px){
+  section:has(> [data-contact]) { padding-left:10px !important; padding-right:10px !important; padding-top:48px !important; padding-bottom:48px !important; }
+  [data-contact] { grid-template-columns:1fr !important; padding:28px 12px 16px !important; gap:24px !important; border-radius:22px !important; }
+  [data-contact] [data-contact-side] { position:static !important; padding:0 6px; }
+  [data-contact] [data-contact-side] h2 { font-size:40px !important; letter-spacing:-1.6px !important; }
+}
 
 /* ---- Boutons « liquid glass » ---- */
 [data-btn], [data-chip], #admova-consent button { transition:background .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease !important; }
