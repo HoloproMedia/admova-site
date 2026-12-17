@@ -9,7 +9,7 @@
     var calque=f.querySelector('.sombre'), raf=0;
     function maj(){
       raf=0;
-      var ligne=window.innerHeight*0.6, v=0, secs=document.querySelectorAll('#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#zone,#avis,#avis + section,#contact');
+      var ligne=window.innerHeight*0.6, v=0, secs=document.querySelectorAll('#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#stories,#zone,#avis,#avis + section,#contact');
       for(var i=0;i<secs.length;i++){
         var r=secs[i].getBoundingClientRect();
         if(r.top<=ligne && r.bottom>ligne){ v = SOMBRES.indexOf(secs[i].id)>-1 ? 1 : 0; break; }

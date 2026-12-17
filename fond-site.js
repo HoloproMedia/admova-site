@@ -16,10 +16,15 @@
         if(s.hasAttribute('data-fond')) return;
         var st=(s.getAttribute('style')||'').replace(/\s/g,'');
         var sombre = i===0 || /background:#F5F6F7|background:rgb\(245,246,247\)/i.test(st);
-        if(!sombre && i>1 && s.querySelector('h2[data-bigh]')){ grands++; if(grands%3===2) sombre=true; }
+
         if(s.id==='contact' || s.querySelector('form')) sombre=false;
         s.setAttribute('data-fond', sombre?'sombre':'clair');
       });
+      // moins de changements de couleur : une section courte coincée entre deux sections de l'autre couleur prend leur couleur
+      for(var k=1;k<secs.length-1;k++){
+        var a=secs[k-1].getAttribute('data-fond'), c=secs[k+1].getAttribute('data-fond'), m=secs[k].getAttribute('data-fond');
+        if(a===c && m!==a && secs[k].offsetHeight < innerHeight*0.9 && secs[k+1].id!=='contact' && !secs[k].querySelector('form')) secs[k].setAttribute('data-fond',a);
+      }
     }
     function maj(){
       raf=0; marque();

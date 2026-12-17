@@ -55,3 +55,10 @@
   [data-card]:hover{ transform:none; }
 }
 @media (max-width:720px){ [data-live]{ font-size:10.5px; letter-spacing:1px; padding:7px 12px 7px 10px; } }
+
+/* 9. Lueur orange qui suit la souris sur le fond de toutes les pages (ordinateur uniquement) */
+#ad-lueur{ position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:0; transition:opacity .6s ease;
+  background:radial-gradient(520px circle at var(--lx,50%) var(--ly,50%), rgba(255,138,76,.26), rgba(255,138,76,.09) 40%, transparent 70%); }
+#ad-lueur.on{ opacity:1; }
+html.fond-sombre #ad-lueur{ background:radial-gradient(560px circle at var(--lx,50%) var(--ly,50%), rgba(255,150,90,.32), rgba(232,85,42,.12) 40%, transparent 70%); }
+@media (hover:none), (prefers-reduced-motion:reduce){ #ad-lueur{ display:none; } }

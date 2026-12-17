@@ -3,7 +3,7 @@
    tous les textes posés directement sur le fond passent en clair, y compris ceux d'une section claire
    qui entre ou sort de l'écran ; les « îlots » opaques (cartes, encarts, formulaires, avis) gardent leurs couleurs.
    Textes et fond changent à la même vitesse et avec la même courbe. */
-:root{ --fondu:1.8s cubic-bezier(.7,0,.3,1); --txt-clair:#FBF7F2; --txt-doux:rgba(251,247,242,.84); }
+:root{ --fondu:2.6s cubic-bezier(.65,0,.35,1); --texte-delai:1.65s; --txt-clair:#FBF7F2; --txt-doux:rgba(251,247,242,.84); }
 
 section :is(h1,h2,h3,h4,p,span,a,li,td,th,nav,strong,b,em,small,figcaption,div,[data-kword]){
   /* retour vers un fond clair : le texte reste clair tant que le fond est encore foncé, puis fonce rapidement */
