@@ -32,3 +32,6 @@ html.fond-sombre :is(#hero,#preuve,#diffusion,#etapes,#pourquoi,#tf1,#pourqui,#z
 
 /* orange foncé (#B8480F / #D85A1A) sur fond foncé : passe en orange clair, lisible */
 html.fond-sombre section :is([style*="color:#B8480F"],[style*="color: rgb(184, 72, 15)"],[style*="color:#D85A1A"],[style*="color: rgb(216, 90, 26)"],[style*="color:#C2410C"]):not([data-fond="clair"] :is([data-card],[data-geoblock],[data-contact],[style*="background:#ffffff"],[style*="background: rgb(255, 255, 255)"],[style*="background:#FDF0E8"],[style*="background: rgb(253, 240, 232)"],[style*="background:#F5F6F7"]) *, figure *, form *, [data-avis-defile] *, [data-btn], [data-btn] *, button, button *, [data-chip], [data-chip] *, [data-kchip], [data-kchip] *, input, select, textarea){ color:#FFB88A !important; }
+
+/* Pied de page : logo clair sur fond foncé (jamais de foncé sur foncé) */
+html.fond-sombre footer img[src*="logo-admova"]{ filter:brightness(0) invert(1); opacity:.92; transition:filter .4s ease; }
