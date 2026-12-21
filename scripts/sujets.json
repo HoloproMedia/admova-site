@@ -15,26 +15,6 @@
     "sujet": "TV segmentée (TV adressable) : définition, fonctionnement, différence avec la TV connectée et usages pour une enseigne locale"
   },
   {
-    "slug": "geo-conquesting-concurrents",
-    "motcle": "géo-conquesting",
-    "sujet": "Géo-conquesting : diffuser sa publicité autour des points de vente concurrents, intérêt, limites et bonnes pratiques"
-  },
-  {
-    "slug": "publicite-rachat-or-geolocalisee",
-    "motcle": "publicité rachat d'or",
-    "sujet": "Publicité pour un comptoir de rachat d'or : toucher les habitants de sa zone à la TV connectée et en streaming, messages et moments clés"
-  },
-  {
-    "slug": "publicite-opticien-locale",
-    "motcle": "publicité opticien",
-    "sujet": "Publicité locale pour un opticien : attirer les clients de sa zone de chalandise avec la TV connectée et le streaming"
-  },
-  {
-    "slug": "publicite-salle-de-sport-locale",
-    "motcle": "publicité salle de sport",
-    "sujet": "Publicité locale pour une salle de sport : remplir les inscriptions de janvier et de septembre grâce au géociblage"
-  },
-  {
     "slug": "geo-reperage-publicite-commerce",
     "motcle": "géo-repérage",
     "sujet": "Le géo-repérage appliqué au commerce de proximité : définir un périmètre autour d'une boutique et en mesurer l'effet"
@@ -88,5 +68,50 @@
     "slug": "publicite-multi-sites-budget-par-point-de-vente",
     "motcle": "publicité multi-sites",
     "sujet": "Publicité multi-sites : comment répartir son budget entre points de vente selon leur potentiel local. Les critères à croiser (densité de population, concurrence, panier moyen, saisonnalité) pour décider quel magasin reçoit quelle part du budget et quelle pression publicitaire, avec la méthode pour créer des géofences adaptés à chaque site et piloter l'ensemble depuis un tableau de bord unique."
+  },
+  {
+    "slug": "spot-publicitaire-tv-pme",
+    "motcle": "spot publicitaire TV",
+    "sujet": "Créer un spot publicitaire TV quand on est une PME : durée, message, format pour la TV connectée, et pourquoi la création est incluse chez Admova."
+  },
+  {
+    "slug": "publicite-m6-plus-pme",
+    "motcle": "publicité M6+",
+    "sujet": "Faire de la publicité sur M6+ et le replay de M6 et W9 quand on est une PME locale : formats, ciblage par zone, budget."
+  },
+  {
+    "slug": "publicite-replay-tv",
+    "motcle": "publicité replay TV",
+    "sujet": "La publicité en replay TV (TF1+, M6+) : comment elle fonctionne, différence avec la TV en direct, intérêt pour une enseigne locale."
+  },
+  {
+    "slug": "publicite-tv-restaurant",
+    "motcle": "publicité TV restaurant",
+    "sujet": "Publicité TV pour un restaurant : passer sur TF1+ et en streaming uniquement auprès des foyers du quartier, avec quel rayon et quel message."
+  },
+  {
+    "slug": "publicite-tv-salle-de-sport",
+    "motcle": "publicité TV salle de sport",
+    "sujet": "Publicité TV pour une salle de sport : spot en TV connectée dans la zone de la salle, rentrée et janvier, rayon indicatif."
+  },
+  {
+    "slug": "publicite-tv-concession-automobile",
+    "motcle": "publicité TV concession automobile",
+    "sujet": "Publicité TV pour une concession automobile : annoncer des portes ouvertes à la télé, uniquement dans la zone de la concession."
+  },
+  {
+    "slug": "geo-conquesting-concurrents",
+    "motcle": "géo-conquesting",
+    "sujet": "Géo-conquesting : diffuser sa publicité autour des points de vente concurrents, intérêt, limites et bonnes pratiques"
+  },
+  {
+    "slug": "publicite-rachat-or-geolocalisee",
+    "motcle": "publicité rachat d'or",
+    "sujet": "Publicité pour un comptoir de rachat d'or : toucher les habitants de sa zone à la TV connectée et en streaming, messages et moments clés"
+  },
+  {
+    "slug": "publicite-opticien-locale",
+    "motcle": "publicité opticien",
+    "sujet": "Publicité locale pour un opticien : attirer les clients de sa zone de chalandise avec la TV connectée et le streaming"
   }
 ]
