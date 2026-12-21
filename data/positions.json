@@ -77,5 +77,71 @@
         "clics": 7
       }
     }
+  },
+  {
+    "semaine": "2026-12-12 → 2026-12-18",
+    "date": "2026-12-21",
+    "clics": 17,
+    "impressions": 517,
+    "mots": {
+      "publicité géolocalisée": {
+        "position": 35.5,
+        "impressions": 36,
+        "clics": 0
+      },
+      "publicité géociblée": null,
+      "géociblage": {
+        "position": 9,
+        "impressions": 1,
+        "clics": 0
+      },
+      "géofencing": {
+        "position": 44.4,
+        "impressions": 23,
+        "clics": 0
+      },
+      "geofence": {
+        "position": 5,
+        "impressions": 5,
+        "clics": 0
+      },
+      "zone de chalandise": {
+        "position": 9.6,
+        "impressions": 8,
+        "clics": 0
+      },
+      "publicité tv connectée": {
+        "position": 21,
+        "impressions": 7,
+        "clics": 0
+      },
+      "publicité tv pme": null,
+      "publicité tv locale": null,
+      "tf1 admanager": {
+        "position": 21.6,
+        "impressions": 7,
+        "clics": 0
+      },
+      "tf1 business partners": {
+        "position": 4.5,
+        "impressions": 4,
+        "clics": 0
+      },
+      "publicité tf1": null,
+      "drive to store": null,
+      "régie publicitaire": {
+        "position": 5,
+        "impressions": 2,
+        "clics": 0
+      },
+      "publicité locale": null,
+      "publicité restaurant": null,
+      "admova": {
+        "position": 1.6,
+        "impressions": 42,
+        "clics": 17
+      },
+      "spot tv local": null
+    }
   }
 ]
