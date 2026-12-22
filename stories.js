@@ -11,7 +11,7 @@
       '<video playsinline preload="auto"></video>'+
       '<button type="button" class="st-zone st-g" aria-label="Vidéo précédente"></button><button type="button" class="st-zone st-d" aria-label="Vidéo suivante"></button>'+
       '<button type="button" class="st-son" aria-label="Couper le son">🔊</button><button type="button" class="st-fermer" aria-label="Fermer">✕</button>'+
-      '<a class="st-cta" href="#contact">Passer à la télé</a></div>';
+      '<a class="st-cta" href="#contact">Recevoir mon devis</a></div>';
     document.body.appendChild(L);
     var v=L.querySelector('video'), barres=[].slice.call(L.querySelectorAll('.st-prog b')), nom=L.querySelector('.st-nom'), son=L.querySelector('.st-son'), cur=0, raf=0, retour=null;
     function maj(){ barres.forEach(function(b,i){ b.style.width = i<cur?'100%': i>cur?'0': (v.duration? (100*v.currentTime/v.duration)+'%':'0'); }); raf=requestAnimationFrame(maj); }
