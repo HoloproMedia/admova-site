@@ -89,6 +89,10 @@ catch (e) { console.error('Semaine indisponible :', String(e.message || e).slice
 const mots = JSON.parse(fs.readFileSync('data/mots-cles.json', 'utf8'));
 const histo = fs.existsSync('data/positions.json') ? JSON.parse(fs.readFileSync('data/positions.json', 'utf8')) : [];
 const snap = { semaine: `${jour(9)} → ${jour(3)}`, date: jour(0), clics: semaine.reduce((a, r) => a + r.clicks, 0), impressions: semaine.reduce((a, r) => a + r.impressions, 0), mots: {} };
+// Chiffres « hors marque » : sans les recherches contenant « admova » (dont celles de l'équipe, que Google ne permet pas d'exclure par adresse IP).
+const horsMarque = semaine.filter(r => !/adm[o0]va/i.test(norm(r.keys[0])));
+snap.clicsHorsMarque = horsMarque.reduce((a, r) => a + r.clicks, 0);
+snap.impressionsHorsMarque = horsMarque.reduce((a, r) => a + r.impressions, 0);
 for (const m of mots) {
   const k = norm(m), rows = semaine.filter(r => norm(r.keys[0]).includes(k));
   const imp = rows.reduce((a, r) => a + r.impressions, 0);
@@ -99,6 +103,7 @@ const nouvHisto = [...histo.filter(h => h.date !== snap.date), snap].slice(-104)
 fs.writeFileSync('data/positions.json', JSON.stringify(nouvHisto, null, 2));
 const fleche = (m) => { const a = snap.mots[m], b = prec && prec.mots[m]; if (!a) return '—'; if (!b) return 'nouveau'; const d = b.position - a.position; return Math.abs(d) < 0.5 ? '=' : d > 0 ? `▲ +${d.toFixed(1)}` : `▼ ${d.toFixed(1)}`; };
 const classMd = ['## Classement de la semaine sur les mots importants', '', `Semaine ${snap.semaine} · Clics : **${snap.clics}**${prec ? ` (semaine d'avant : ${prec.clics})` : ''} · Impressions : **${snap.impressions}**${prec ? ` (${prec.impressions})` : ''}`, '',
+  `**Hors recherches « admova »** (chiffres à suivre en priorité, sans les recherches de la marque faites par l'équipe) : clics **${snap.clicsHorsMarque}**${prec && prec.clicsHorsMarque != null ? ` (semaine d'avant : ${prec.clicsHorsMarque})` : ''} · impressions **${snap.impressionsHorsMarque}**${prec && prec.impressionsHorsMarque != null ? ` (${prec.impressionsHorsMarque})` : ''}`, '',
   '| Mot-clé | Position moyenne | Évolution | Impressions | Clics |', '|---|---|---|---|---|',
   ...mots.map(m => { const a = snap.mots[m]; return `| ${m} | ${a ? a.position : 'pas encore visible'} | ${fleche(m)} | ${a ? a.impressions : 0} | ${a ? a.clics : 0} |`; }),
   '', '_Position moyenne sur Google pour toutes les recherches contenant ce mot-clé (1 = premier résultat, 1re page = 1 à 10). ▲ = on monte._', ''].join('\n');
