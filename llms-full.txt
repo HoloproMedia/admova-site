@@ -588,7 +588,7 @@ Vous recevez un rapport régulier avec les affichages, les clics et, selon les c
 La zone touristique utile se situe généralement entre 10 et 20 km : elle couvre les sites de visite, les axes de passage et les villages alentour.
 
 **Peut-on cibler les touristes étrangers ?**
-On cible les personnes physiquement présentes dans la zone, quelle que soit leur origine. Le message peut être rédigé dans la langue de votre clientèle.
+On cible les foyers de la zone choisie, dans chaque pays. Le message peut être rédigé dans la langue de votre clientèle.
 
 **Peut-on diffuser seulement pendant la saison ?**
 Oui. Les dates, les jours et les horaires se règlent librement, campagne par campagne.
