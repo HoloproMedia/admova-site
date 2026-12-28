@@ -1196,11 +1196,16 @@ Les volumes et estimations affichés sont communiqués à titre purement indicat
 #avis [data-avis-piste]{display:flex;gap:16px;width:max-content;animation:avisDefile 60s linear infinite;will-change:transform;-webkit-transform:translateZ(0);transform:translateZ(0)}
 #avis [data-avis-card]{-webkit-backdrop-filter:none !important;backdrop-filter:none !important;background:rgba(255,255,255,.92) !important}
 #avis [data-avis-defile]:hover [data-avis-piste],#avis [data-avis-defile]:focus-within [data-avis-piste]{animation-play-state:paused}
-#avis [data-avis-card]{flex:0 0 380px;box-sizing:border-box}
+#avis [data-avis-card]{flex:0 0 290px;box-sizing:border-box}
+#avis [data-avis-card]{padding:20px !important;gap:12px !important;border-radius:18px !important}
+#avis [data-avis-card] blockquote{font-size:14px !important;line-height:1.6 !important}
+#avis [data-avis-card] figcaption > span:last-child > span:first-child{font-size:14px !important}
+#avis [data-avis-card] figcaption > span:last-child > span:last-child{font-size:12px !important}
+#avis [data-avis-card] svg[width="16"]{width:14px;height:14px}
 #avis [data-avis-note]{flex-direction:row !important;flex-wrap:wrap;align-items:center !important;gap:14px 28px !important}
 #avis [data-avis-note] p{flex:1 1 260px}
 @keyframes avisDefile{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 8px))}}
-@media (max-width:767px){#avis [data-avis-card]{flex-basis:290px}#avis [data-avis-defile]{margin:0 -16px;-webkit-mask-image:none;mask-image:none}#avis [data-avis-piste]{animation-duration:45s}}
+@media (max-width:767px){#avis [data-avis-card]{flex-basis:240px}#avis [data-avis-defile]{margin:0 -16px;-webkit-mask-image:none;mask-image:none}#avis [data-avis-piste]{animation-duration:45s}}
 @media (prefers-reduced-motion:reduce){#avis [data-avis-piste]{animation:none}#avis [data-avis-defile]{overflow-x:auto}}
 </style>
   <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
