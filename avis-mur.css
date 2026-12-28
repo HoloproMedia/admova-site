@@ -1,0 +1,47 @@
+/* Accueil : mur d'avis Google (cartes sombres autonomes : texte toujours clair sur fond foncé) */
+#avis [data-am-mur]{display:grid;grid-template-columns:300px minmax(0,1fr);gap:22px;align-items:stretch}
+#avis .am-score{position:relative;overflow:hidden;border-radius:24px;padding:30px 26px;display:flex;flex-direction:column;gap:14px;justify-content:center;
+  background:#140e0c radial-gradient(120% 80% at 0% 0%,rgba(255,138,76,.38),transparent 60%),radial-gradient(90% 70% at 100% 100%,rgba(232,85,42,.22),transparent 60%);
+  border:1px solid rgba(255,176,103,.28);box-shadow:0 30px 60px -30px rgba(232,85,42,.55)}
+#avis .am-score *{color:#F6F1EA !important}
+#avis .am-google{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;opacity:.92}
+#avis .am-google svg{width:20px;height:20px}
+#avis .am-note{font-size:84px;font-weight:800;line-height:.9;letter-spacing:-4px}
+#avis .am-note small{font-size:28px;letter-spacing:-1px;opacity:.6;margin-left:4px}
+#avis .am-score .am-etoiles svg{width:22px;height:22px}
+#avis .am-score p{margin:0;font-size:14.5px;line-height:1.55;opacity:.78}
+#avis .am-btns{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+#avis .am-btns a{display:flex;justify-content:center;align-items:center;gap:8px;border-radius:9999px;padding:13px 18px;font-size:14.5px;font-weight:700;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+#avis .am-btns a:first-child{background:linear-gradient(100deg,#FF8A4C,#E8552A 55%,#B8480F);box-shadow:0 12px 26px -10px rgba(232,85,42,.8)}
+#avis .am-btns a:last-child{border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.04)}
+#avis .am-btns a:hover{transform:translateY(-2px)}
+#avis .am-rangs{display:flex;flex-direction:column;gap:14px;min-width:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+#avis [data-am-rang]{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#avis [data-am-rang]::-webkit-scrollbar{display:none}
+#avis .am-piste{display:flex;gap:14px;width:max-content;padding:4px 2px}
+#avis .am-carte{position:relative;margin:0;flex:0 0 300px;box-sizing:border-box;border-radius:20px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:12px;
+  background-color:rgba(26,18,15,.86);background-image:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.015) 55%);
+  border:1px solid rgba(255,255,255,.10);transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease}
+#avis .am-carte:hover{border-color:rgba(255,160,100,.5);transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(232,85,42,.7)}
+#avis .am-carte *{color:#F3EEE8 !important}
+#avis .am-guillemet{position:absolute;top:6px;right:16px;font-size:72px;line-height:1;font-family:Georgia,serif;font-weight:700;background:linear-gradient(160deg,#FFB067,#E8552A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;opacity:.55;pointer-events:none}
+#avis .am-etoiles{display:flex;gap:2px}
+#avis .am-carte .am-etoiles svg{width:15px;height:15px}
+#avis .am-carte blockquote{margin:0;font-size:14px;line-height:1.62;opacity:.9}
+#avis .am-carte figcaption{margin-top:auto;display:flex;align-items:center;gap:11px;padding-top:4px}
+#avis .am-avatar{position:relative;flex:0 0 auto;width:40px;height:40px;border-radius:9999px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px -6px rgba(232,85,42,.7)}
+#avis .am-avatar .am-g{position:absolute;right:-3px;bottom:-3px;width:18px;height:18px;border-radius:9999px;background:#fff;display:flex;align-items:center;justify-content:center}
+#avis .am-nom{display:flex;flex-direction:column;line-height:1.25}
+#avis .am-nom b{font-size:14px}
+#avis .am-nom small{font-size:12px;opacity:.6}
+#avis .am-nom a{text-decoration:underline;text-underline-offset:2px;opacity:1}
+@media (max-width:900px){
+  #avis [data-am-mur]{grid-template-columns:1fr}
+  #avis .am-score{flex-direction:row;flex-wrap:wrap;align-items:center;padding:22px;gap:10px 18px}
+  #avis .am-note{font-size:60px}
+  #avis .am-score p{flex:1 1 200px}
+  #avis .am-btns{flex-direction:row;flex-wrap:wrap;width:100%}
+  #avis .am-btns a{flex:1 1 140px}
+  #avis .am-carte{flex-basis:258px}
+  #avis .am-rangs{margin:0 -16px}
+}
