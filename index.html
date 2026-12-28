@@ -1198,6 +1198,7 @@ Les volumes et estimations affichés sont communiqués à titre purement indicat
 #avis [data-avis-defile]:hover [data-avis-piste],#avis [data-avis-defile]:focus-within [data-avis-piste]{animation-play-state:paused}
 #avis [data-avis-card]{flex:0 0 290px;box-sizing:border-box}
 #avis [data-avis-card]{padding:20px !important;gap:12px !important;border-radius:18px !important}
+@media (min-width:768px){#avis [data-avis-piste]{display:grid !important;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:290px;gap:14px !important}#avis [data-avis-card]{flex:none !important;width:auto}}
 #avis [data-avis-card] blockquote{font-size:14px !important;line-height:1.6 !important}
 #avis [data-avis-card] figcaption > span:last-child > span:first-child{font-size:14px !important}
 #avis [data-avis-card] figcaption > span:last-child > span:last-child{font-size:12px !important}
