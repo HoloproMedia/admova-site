@@ -143,5 +143,101 @@
       },
       "spot tv local": null
     }
+  },
+  {
+    "semaine": "2026-12-19 → 2026-12-25",
+    "date": "2026-12-28",
+    "clics": 11,
+    "impressions": 926,
+    "mots": {
+      "publicité géolocalisée": {
+        "position": 47.7,
+        "impressions": 43,
+        "clics": 0
+      },
+      "publicité géociblée": null,
+      "géociblage": {
+        "position": 10,
+        "impressions": 1,
+        "clics": 0
+      },
+      "géofencing": {
+        "position": 55.9,
+        "impressions": 19,
+        "clics": 0
+      },
+      "geofence": {
+        "position": 1.6,
+        "impressions": 5,
+        "clics": 0
+      },
+      "zone de chalandise": {
+        "position": 13.7,
+        "impressions": 11,
+        "clics": 0
+      },
+      "publicité tv connectée": {
+        "position": 7.1,
+        "impressions": 10,
+        "clics": 0
+      },
+      "publicité tv pme": null,
+      "publicité tv locale": null,
+      "tf1 admanager": {
+        "position": 20.4,
+        "impressions": 25,
+        "clics": 0
+      },
+      "tf1 business partners": null,
+      "publicité tf1": null,
+      "drive to store": {
+        "position": 13.5,
+        "impressions": 2,
+        "clics": 0
+      },
+      "régie publicitaire": {
+        "position": 15,
+        "impressions": 3,
+        "clics": 0
+      },
+      "publicité locale": {
+        "position": 35.7,
+        "impressions": 15,
+        "clics": 0
+      },
+      "publicité restaurant": {
+        "position": 31,
+        "impressions": 2,
+        "clics": 0
+      },
+      "admova": {
+        "position": 2.3,
+        "impressions": 37,
+        "clics": 11
+      },
+      "spot tv local": null,
+      "publicité streaming": null,
+      "publicité tv": {
+        "position": 10.3,
+        "impressions": 24,
+        "clics": 0
+      },
+      "pub tv": {
+        "position": 9.4,
+        "impressions": 9,
+        "clics": 0
+      },
+      "publicité télé": null,
+      "spot publicitaire tv": null,
+      "prix publicité tv": null,
+      "publicité tf1+": null,
+      "publicité m6+": null,
+      "publicité replay": null,
+      "pub tv locale": null,
+      "publicité tv paris": null,
+      "publicité tv lyon": null
+    },
+    "clicsHorsMarque": 0,
+    "impressionsHorsMarque": 889
   }
 ]
