@@ -43,3 +43,14 @@ html.fond-sombre section[data-fond="sombre"] :is([style*="background:#EFF0F2"],[
   [style*="background:#F6F1E7"],[style*="background: rgb(246, 241, 231)"],[style*="background:#E5E7EB"],[style*="background: #E5E7EB"],[style*="background: rgb(229, 231, 235)"]){
   background:rgba(255,255,255,.10) !important; border-color:rgba(255,255,255,.12) !important; }
 html.fond-sombre section[data-fond="sombre"] [style*="background:#EFF0F2"] > [style*="background:#ffffff"]{ background:rgba(14,11,10,.72) !important; }
+
+/* Boutons posés sur une section sombre : jamais de texte foncé sur fond foncé */
+html.fond-sombre section[data-fond="sombre"] [data-btn="solid"]:not([data-vidend-a] *){
+  background:linear-gradient(180deg, #ffffff 0%, rgba(255,255,255,.9) 60%, rgba(255,246,239,.92) 100%) !important;
+  color:#0A0A0A !important; border-color:rgba(255,255,255,.95) !important; }
+html.fond-sombre section[data-fond="sombre"] [data-btn="solid"]:not([data-vidend-a] *):hover{ background:#ffffff !important; color:#B8480F !important; }
+html.fond-sombre section[data-fond="sombre"] :is([data-btn="line"],[data-btn="light"],[data-btn="onfill"],[data-btn=""]){
+  background:rgba(255,255,255,.08) !important; border:1px solid rgba(255,255,255,.38) !important; color:#ffffff !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18) !important; }
+html.fond-sombre section[data-fond="sombre"] :is([data-btn="line"],[data-btn="light"],[data-btn="onfill"],[data-btn=""]):hover{
+  background:rgba(255,255,255,.16) !important; border-color:rgba(255,255,255,.6) !important; color:#ffffff !important; }
