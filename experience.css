@@ -133,3 +133,16 @@ html{ scroll-behavior:smooth; }
 .x-diapo-tag b:nth-child(2){ animation-delay:5s; } .x-diapo-tag b:nth-child(3){ animation-delay:10s; }
 @keyframes x-diapo-tag{ 0%,33%{opacity:1;background:#E8590C} 40%,100%{opacity:.45;background:rgba(10,10,10,.55)} }
 @media (prefers-reduced-motion:reduce){ .x-diapo img,.x-diapo-tag b{ animation:none !important; } .x-diapo img:first-child{ opacity:1; } }
+
+/* Bouton WhatsApp flottant (en bas à gauche, le bouton « haut de page » est à droite) */
+#x-wa{ position:fixed; left:18px; bottom:18px; z-index:60; display:flex; align-items:center; gap:0; height:52px; padding:0 14px; border-radius:999px;
+  background:#25D366; color:#fff !important; text-decoration:none; box-shadow:0 10px 28px -10px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.35);
+  font:700 14px/1 Inter,system-ui,sans-serif; transition:gap .3s, padding .3s, scale .2s; }
+#x-wa svg{ width:24px; height:24px; flex:none; }
+#x-wa span{ max-width:0; overflow:hidden; white-space:nowrap; transition:max-width .35s ease; }
+#x-wa:hover, #x-wa:focus-visible{ gap:9px; padding-right:18px; }
+#x-wa:hover span, #x-wa:focus-visible span{ max-width:220px; }
+#x-wa:active{ scale:.95; }
+#x-wa:focus-visible{ outline:3px solid #FFB067; outline-offset:3px; }
+@media (max-width:600px){ #x-wa{ left:14px; bottom:14px; height:48px; padding:0 12px; } }
+@media print{ #x-wa{ display:none; } }
