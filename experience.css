@@ -39,6 +39,8 @@ html.x-part #x-voile{ opacity:1; }
 /* ---------- 6. Mise en scène des médias ---------- */
 img.x-media, video.x-media{ clip-path:inset(7% 7% 7% 7% round 18px); scale:1.06; opacity:.001;
   transition:clip-path 1.25s var(--x-ease-out), scale 1.6s var(--x-ease-out), opacity .7s ease; }
+/* image qui partage sa carte avec du texte : pas de zoom ni de découpe, simple fondu */
+[data-card] > img.x-media{ scale:1 !important; clip-path:none !important; }
 img.x-media.x-in, video.x-media.x-in{ clip-path:inset(0 0 0 0 round 0px); scale:1; opacity:1; }
 /* cadre lumineux qui tourne autour de la vidéo de présentation */
 .x-cadre{ position:relative; isolation:isolate; }
