@@ -85,7 +85,7 @@
       img.classList.add('x-media');
       if(dejaVu(img)) img.classList.add('x-in'); else io.observe(img);
       // 3. parallaxe interne si l'image est dans un cadre qui coupe ce qui dépasse
-      var p=img.parentElement; if(p && /hidden|clip/.test(getComputedStyle(p).overflow) && (img.getBoundingClientRect().width>420 || w>=420)){
+      var p=img.parentElement; if(p && p.children.length===1 && /hidden|clip/.test(getComputedStyle(p).overflow) && (img.getBoundingClientRect().width>420 || w>=420)){
         img.classList.add('x-px-img'); pxEls.push({el:img, f:-0.06, interne:true});
       }
     });
