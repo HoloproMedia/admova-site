@@ -122,3 +122,14 @@ html{ scroll-behavior:smooth; }
   .x-tilt{ transform:none !important; }
   html.x-nav-cache [data-navwrap]{ translate:none; }
 }
+
+/* Accueil : diaporama TF1+ / M6+ / Netflix dans la carte TV */
+.x-diapo{ position:relative; width:100%; height:100%; min-height:260px; aspect-ratio:1508/640; overflow:hidden; background:#2a1f16; }
+.x-diapo img{ position:absolute !important; inset:0; opacity:0; animation:x-diapo 15s infinite; }
+.x-diapo img:nth-child(1){ animation-delay:0s; } .x-diapo img:nth-child(2){ animation-delay:5s; } .x-diapo img:nth-child(3){ animation-delay:10s; }
+@keyframes x-diapo{ 0%{opacity:0;scale:1.04} 6%{opacity:1} 33%{opacity:1} 40%{opacity:0;scale:1} 100%{opacity:0} }
+.x-diapo-tag{ position:absolute; left:14px; bottom:14px; display:flex; gap:6px; }
+.x-diapo-tag b{ font:700 12px/1 Inter,system-ui,sans-serif; color:#fff; background:rgba(10,10,10,.55); backdrop-filter:blur(6px); padding:6px 10px; border-radius:999px; opacity:.45; animation:x-diapo-tag 15s infinite; }
+.x-diapo-tag b:nth-child(2){ animation-delay:5s; } .x-diapo-tag b:nth-child(3){ animation-delay:10s; }
+@keyframes x-diapo-tag{ 0%,33%{opacity:1;background:#E8590C} 40%,100%{opacity:.45;background:rgba(10,10,10,.55)} }
+@media (prefers-reduced-motion:reduce){ .x-diapo img,.x-diapo-tag b{ animation:none !important; } .x-diapo img:first-child{ opacity:1; } }
