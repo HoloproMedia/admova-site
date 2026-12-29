@@ -79,7 +79,7 @@
     // 6. médias : grandes images qui se dévoilent
     main.querySelectorAll('img:not(.x-m)').forEach(function(img){
       img.classList.add('x-m');
-      if(img.closest('#hero') || img.closest('[data-story]') || img.closest('[data-navwrap]') || img.closest('footer') || img.closest('.am-carte')) return;
+      if(img.closest('#hero') || img.closest('[data-story]') || img.closest('[data-navwrap]') || img.closest('footer') || img.closest('.am-carte') || img.closest('.x-diapo')) return;
       var w=img.getAttribute('width')|0; if(w && w<360) return;
       if(/logo|icon|favicon|\.svg/i.test(img.src)) return;
       img.classList.add('x-media');
