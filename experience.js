@@ -31,9 +31,18 @@
   if(calme){ return; }
 
   /* ---------- observateur commun : sections, scroll, médias ---------- */
-  var io = new IntersectionObserver(function(es){
-    es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('x-in'); io.unobserve(en.target); } });
-  },{rootMargin:'0px 0px -8% 0px', threshold:0.12});
+  // Déclenchement fiable : à chaque image du défilement, on révèle ce qui entre dans l'écran.
+  // (un IntersectionObserver ne voit pas un titre masqué par clip-path : on mesure donc la boîte nous-mêmes)
+  var io = { observe:function(){ attente=true; } , unobserve:function(){} }, attente=true;
+  function rattrape(){
+    if(!attente) return;
+    var limite=innerHeight*0.9, reste=0;
+    D.querySelectorAll('.x-titre:not(.x-in),.x-rev:not(.x-in),.x-media:not(.x-in)').forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top<limite && r.bottom>-40) el.classList.add('x-in'); else if(r.bottom<=-40) el.classList.add('x-in'); else reste++;
+    });
+    attente = reste>0;
+  }
 
   function dejaVu(el){ var r=el.getBoundingClientRect(); return r.bottom < 0; }
 
@@ -121,7 +130,7 @@
       if(o.interne && !o.el.style.scale) o.el.style.scale='1.12';
     }
   }
-  addEventListener('scroll',function(){ if(!tic) tic=requestAnimationFrame(parallaxe); },{passive:true});
+  addEventListener('scroll',function(){ if(!tic) tic=requestAnimationFrame(function(){ parallaxe(); rattrape(); }); },{passive:true});
   addEventListener('resize',function(){ if(!tic) tic=requestAnimationFrame(parallaxe); },{passive:true});
 
   /* ---------- 5. curseur ---------- */
@@ -162,9 +171,9 @@
   var t2=0; addEventListener('scroll',function(){ if(!t2) t2=requestAnimationFrame(function(){ t2=0; surDefilement(); }); },{passive:true});
 
   /* ---------- lancement + reprise si le moteur de la page redessine le contenu ---------- */
-  function go(){ scan(); parallaxe(); surDefilement(); }
+  function go(){ scan(); parallaxe(); rattrape(); surDefilement(); }
   if(D.readyState==='loading') D.addEventListener('DOMContentLoaded',go); else go();
-  var n=0, iv=setInterval(function(){ scan(); parallaxe(); if(++n>12) clearInterval(iv); },400);
-  var mo=new MutationObserver(function(){ clearTimeout(mo.t); mo.t=setTimeout(function(){ scan(); parallaxe(); },250); });
+  var n=0, iv=setInterval(function(){ scan(); parallaxe(); rattrape(); if(++n>12) clearInterval(iv); },400);
+  var mo=new MutationObserver(function(){ clearTimeout(mo.t); mo.t=setTimeout(function(){ scan(); parallaxe(); rattrape(); },250); });
   addEventListener('load',function(){ mo.observe(D.body,{childList:true,subtree:true}); setTimeout(function(){ mo.disconnect(); },8000); });
 })();
