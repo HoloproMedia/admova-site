@@ -113,3 +113,16 @@ html.fond-sombre :is(#hero,#zone) [data-live] span:not(.pt){ color:#FFB88A !impo
 #fond-accueil .sombre i{ transform:scale(calc(.82 + .18 * var(--sombre,1))) translate3d(calc((1 - var(--sombre,1)) * -3vmax), calc((1 - var(--sombre,1)) * 2vmax), 0);
   transition:transform 1.8s cubic-bezier(.22,.61,.36,1); will-change:transform; }
 #fond-accueil .c1, #fond-accueil .c2{ opacity:calc(1 - .45 * var(--sombre,1)); transition:opacity 1.2s ease; }
+
+/* « Là où vos clients regardent » : la ligne en contour (traits) passe en dégradé plein, net à toutes les tailles.
+   Le contour -webkit-text-stroke dessinait des traits parasites à l'intérieur des lettres (police variable). */
+#diffusion [data-kstyle="outline"] [data-kword],
+html.fond-sombre #diffusion [data-kstyle="outline"] [data-kword]{
+  -webkit-text-stroke:0 transparent !important;
+  color:transparent !important;
+  background:linear-gradient(100deg,#FBF4EA 0%,#FFD2A8 45%,#FF8A4C 100%);
+  -webkit-background-clip:text; background-clip:text;
+  padding:0 .04em .08em; }
+#diffusion [data-kstyle="outline"] [data-kword]:hover{ background:linear-gradient(100deg,#FF8A4C,#FF8A4C); -webkit-background-clip:text; background-clip:text; }
+html:not(.fond-sombre) #diffusion [data-kstyle="outline"] [data-kword]{ background:linear-gradient(100deg,#1a120c 0%,#8a3a12 60%,#D85A1A 100%); -webkit-background-clip:text; background-clip:text; }
+#diffusion [data-kword]{ -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; text-rendering:geometricPrecision; }
