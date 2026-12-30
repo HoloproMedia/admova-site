@@ -33,8 +33,15 @@
         var r=secs[i].getBoundingClientRect();
         if(r.top<=ligne && r.bottom>ligne){ v = secs[i].getAttribute('data-fond')==='sombre' ? 1 : 0; break; }
       }
-      calque.style.setProperty('--sombre', v);
-      document.documentElement.classList.toggle('fond-sombre', v===1);
+      bascule(v);
+    }
+    // anti-clignotement : on ne change de couleur que si le nouvel état tient un instant
+    var actuel=null, tEtat=0;
+    function applique(v){ actuel=v; f.style.setProperty('--sombre', v); calque.style.setProperty('--sombre', v); document.documentElement.classList.toggle('fond-sombre', v===1); }
+    function bascule(v){
+      if(actuel===null){ applique(v); return; }
+      if(v===actuel){ clearTimeout(tEtat); tEtat=0; return; }
+      if(!tEtat) tEtat=setTimeout(function(){ tEtat=0; applique(v); }, 120);
     }
     function demande(){ if(!raf) raf=requestAnimationFrame(maj); }
     window.addEventListener('scroll',demande,{passive:true});
