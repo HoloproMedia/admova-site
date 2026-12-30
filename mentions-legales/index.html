@@ -276,7 +276,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     [data-navwrap] [data-btn="solid"] { padding: 10px 12px !important; font-size: 12px !important; }
   }
 
-  /* flèche du CTA — glyphe Lucide arrow-right intégré (les guillemets d'un data-URI
+  /* flèche du CTA, glyphe Lucide arrow-right intégré (les guillemets d'un data-URI
      cassent un attribut style, la règle vit donc dans la feuille de style) */
   [data-cta-arrow] { display: inline-block; width: 14px; height: 14px; flex: none; background: currentColor; -webkit-mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNCIvPjxwYXRoIGQ9Im0xMiA1IDcgNy03IDciLz48L3N2Zz4=") center / contain no-repeat; mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNCIvPjxwYXRoIGQ9Im0xMiA1IDcgNy03IDciLz48L3N2Zz4=") center / contain no-repeat; }
 
@@ -383,7 +383,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <div data-reveal="" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:18px">
     <nav style="display:flex;align-items:center;gap:8px;font-size:13px;color:#5B6371"><a data-flink href="/" style="color:#5B6371">Accueil</a><span>·</span><span style="color:#0A0A0A;font-weight:600">Mentions légales</span></nav>
     <h1 data-r="h1" style="margin:0;font-size:72px;font-weight:800;line-height:1.02;letter-spacing:-2.9px;color:#0A0A0A;max-width:22ch">Mentions <span data-kmark="">légales</span></h1>
-    <p style="margin:0;font-size:17px;line-height:1.7;color:#5B6371;max-width:68ch">HOLOPRO Média, éditeur du site admova.fr — informations légales, hébergement, propriété intellectuelle et traitement des données personnelles.</p>
+    <p style="margin:0;font-size:17px;line-height:1.7;color:#5B6371;max-width:68ch">HOLOPRO Média, éditeur du site admova.fr, informations légales, hébergement, propriété intellectuelle et traitement des données personnelles.</p>
 
   </div>
 </section>
@@ -659,17 +659,17 @@ class Component extends DCLogic {
         { delay: '0ms', n: '01', k: 'Éditeur du site', mail: true, lines: [
           'HOLOPRO Média, société par actions simplifiée (SAS) au capital de 10 600 €.',
           'Siège social : 212 rue Général Borson, 73000 Chambéry, France.',
-          'SIREN : 890 101 686 — RCS Chambéry 890 101 686.',
+          'SIREN : 890 101 686, RCS Chambéry 890 101 686.',
           'TVA intracommunautaire : FR24 890 101 686.',
           'Co-fondateurs : Josselin Pajean et Bruce Mallet (Président).',
           'Directeur de la publication : Bruce Mallet.',
         ] },
         { delay: '60ms', n: '02', k: 'Hébergement', mail: false, lines: [
-          'Netlify, Inc. — 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.',
+          'Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.',
           'www.netlify.com',
         ] },
         { delay: '120ms', n: '03', k: 'Propriété intellectuelle', mail: false, lines: [
-          'L’ensemble du contenu de ce site — textes, visuels, logotype, structure et code — est la propriété exclusive de HOLOPRO Média. Toute reproduction, même partielle, est interdite sans autorisation écrite préalable.',
+          'L’ensemble du contenu de ce site, textes, visuels, logotype, structure et code, est la propriété exclusive de HOLOPRO Média. Toute reproduction, même partielle, est interdite sans autorisation écrite préalable.',
           'Les marques et logotypes des enseignes citées à titre de référence demeurent la propriété de leurs détenteurs respectifs.',
         ] },
         { delay: '180ms', n: '04', k: 'Données personnelles', mail: true, lines: [
@@ -683,7 +683,7 @@ class Component extends DCLogic {
         { delay: '240ms', n: '05', k: 'Vos droits', mail: true, lines: [
           'Conformément au règlement (UE) 2016/679 (RGPD) et à la loi Informatique et Libertés, vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation du traitement, d’opposition et de portabilité de vos données, ainsi que du droit de retirer votre consentement à tout moment.',
           'Ces droits s’exercent par simple demande à l’adresse ci-dessous. Une réponse vous est apportée dans un délai maximum d’un mois.',
-          'Vous disposez également du droit d’introduire une réclamation auprès de la Commission nationale de l’informatique et des libertés (CNIL), 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 — cnil.fr.',
+          'Vous disposez également du droit d’introduire une réclamation auprès de la Commission nationale de l’informatique et des libertés (CNIL), 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 : cnil.fr.',
         ] },
         { delay: '300ms', n: '06', k: 'Cookies et mesure d’audience', mail: false, lines: [
           'Deux catégories de cookies sont susceptibles d’être déposées sur votre terminal.',
