@@ -3,14 +3,14 @@
    tous les textes posés directement sur le fond passent en clair, y compris ceux d'une section claire
    qui entre ou sort de l'écran ; les « îlots » opaques (cartes, encarts, formulaires, avis) gardent leurs couleurs.
    Textes et fond changent à la même vitesse et avec la même courbe. */
-:root{ --fondu:2.6s cubic-bezier(.65,0,.35,1); --texte-delai:1.65s; --txt-clair:#FBF7F2; --txt-doux:rgba(251,247,242,.84); }
+:root{ --fondu:1.2s cubic-bezier(.65,0,.35,1); --texte-delai:.42s; --txt-clair:#FBF7F2; --txt-doux:rgba(251,247,242,.84); }
 
 section :is(h1,h2,h3,h4,p,span,a,li,td,th,nav,strong,b,em,small,figcaption,div,[data-kword]){
   /* retour vers un fond clair : le texte reste clair tant que le fond est encore foncé, puis fonce rapidement */
-  transition:color .45s ease var(--texte-delai,1.15s), -webkit-text-stroke-color .45s ease var(--texte-delai,1.15s), border-color .45s ease var(--texte-delai,1.15s); }
-/* passage vers un fond foncé : le texte s'éclaircit tout de suite → jamais de texte noir sur fond foncé */
+  transition:color .36s ease var(--texte-delai,.42s), -webkit-text-stroke-color .36s ease var(--texte-delai,.42s), border-color .36s ease var(--texte-delai,.42s); }
+/* dans les deux sens, le texte bascule au milieu du fondu du fond (fond et texte synchronisés) */
 html.fond-sombre section :is(h1,h2,h3,h4,p,span,a,li,td,th,nav,strong,b,em,small,figcaption,div,[data-kword]){
-  transition:color .3s ease 0s, -webkit-text-stroke-color .3s ease 0s, border-color .3s ease 0s; }
+  transition:color .36s ease var(--texte-delai,.42s), -webkit-text-stroke-color .36s ease var(--texte-delai,.42s), border-color .36s ease var(--texte-delai,.42s); }
 section [data-kmark]{ transition:filter var(--fondu); }
 
 /* titres */
@@ -35,3 +35,9 @@ html.fond-sombre section :is([style*="color:#B8480F"],[style*="color: rgb(184, 7
 
 /* Pied de page : logo clair sur fond foncé (jamais de foncé sur foncé) */
 html.fond-sombre footer img[src*="logo-admova"]{ filter:brightness(0) invert(1); opacity:.92; transition:filter .4s ease; }
+
+/* Transitions de couleurs (v2) : cartes, encarts et boutons changent de teinte en même temps que le texte */
+section :is([data-card],[data-geoblock],[data-contact],[data-btn],[data-chip]){
+  transition:background-color .5s ease .3s, border-color .5s ease .3s, box-shadow .5s ease .3s, color .36s ease var(--texte-delai,.42s), transform .2s; }
+@media (prefers-reduced-motion:reduce){ :root{ --fondu:.01s; --texte-delai:0s; } }
+html.x-sans-fondu, html.x-sans-fondu *{ transition:none !important; } /* premier affichage : couleurs justes tout de suite */

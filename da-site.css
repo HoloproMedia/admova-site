@@ -54,3 +54,8 @@ html.fond-sombre section[data-fond="sombre"] :is([data-btn="line"],[data-btn="li
   box-shadow:inset 0 1px 0 rgba(255,255,255,.18) !important; }
 html.fond-sombre section[data-fond="sombre"] :is([data-btn="line"],[data-btn="light"],[data-btn="onfill"],[data-btn=""]):hover{
   background:rgba(255,255,255,.16) !important; border-color:rgba(255,255,255,.6) !important; color:#ffffff !important; }
+
+/* le halo orangé s'allume doucement avec le fond sombre (léger zoom + respiration) */
+#fond-site .sombre i{ transform:scale(calc(.82 + .18 * var(--sombre,1))) translate3d(calc((1 - var(--sombre,1)) * -3vmax), calc((1 - var(--sombre,1)) * 2vmax), 0);
+  transition:transform 1.8s cubic-bezier(.22,.61,.36,1); will-change:transform; }
+#fond-site .c1, #fond-site .c2{ opacity:calc(1 - .45 * var(--sombre,1)); transition:opacity 1.2s ease; }

@@ -108,3 +108,8 @@ html.fond-sombre :is(#hero,#zone) [data-live] span:not(.pt){ color:#FFB88A !impo
 #pourquoi [data-r="two"] > [data-card] img{ display:block; max-width:100% !important; min-width:0; }
 #pourquoi [data-r="two"] > [data-card] > .x-diapo{ align-self:stretch; }
 @media (max-width:1024px){ #pourquoi [data-r="two"] > [data-card] > .x-diapo{ height:auto; } }
+
+/* le halo orangé s'allume doucement avec le fond sombre (léger zoom + respiration) */
+#fond-accueil .sombre i{ transform:scale(calc(.82 + .18 * var(--sombre,1))) translate3d(calc((1 - var(--sombre,1)) * -3vmax), calc((1 - var(--sombre,1)) * 2vmax), 0);
+  transition:transform 1.8s cubic-bezier(.22,.61,.36,1); will-change:transform; }
+#fond-accueil .c1, #fond-accueil .c2{ opacity:calc(1 - .45 * var(--sombre,1)); transition:opacity 1.2s ease; }
