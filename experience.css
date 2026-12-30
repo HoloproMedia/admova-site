@@ -146,3 +146,5 @@ html{ scroll-behavior:smooth; }
 #x-wa:focus-visible{ outline:3px solid #FFB067; outline-offset:3px; }
 @media (max-width:600px){ #x-wa{ left:14px; bottom:14px; height:48px; padding:0 12px; } }
 @media print{ #x-wa{ display:none; } }
+/* Bloc « photo + explication » en haut des pages */
+@media (max-width:820px){ [data-photo-haut]{ grid-template-columns:1fr !important; gap:16px !important; } [data-photo-haut] > div{ padding:0 6px 6px !important; } }
