@@ -103,7 +103,7 @@
     });
     // vidéo de présentation : cadre lumineux + légère parallaxe
     var fig=D.querySelector('#hero figure');
-    if(fig && !fig.classList.contains('x-cadre')){ fig.classList.add('x-cadre','x-px'); pxEls.push({el:fig,f:-0.05}); var r=getComputedStyle(fig).borderRadius; if(r==='0px') fig.style.borderRadius='16px'; }
+    if(fig && !fig.classList.contains('x-cadre')){ fig.classList.add('x-cadre'); var col=fig.parentElement; /* la vidéo et « Nos principaux partenaires » bougent ensemble */ if(col && col.id!=='hero'){ col.classList.add('x-px'); pxEls.push({el:col,f:-0.05}); } var r=getComputedStyle(fig).borderRadius; if(r==='0px') fig.style.borderRadius='16px'; }
 
     // stories : aperçu vidéo muet au survol (ordinateur seulement)
     if(souris) D.querySelectorAll('[data-story]:not(.x-s)').forEach(function(c){
