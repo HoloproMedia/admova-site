@@ -1840,10 +1840,9 @@
     if (w.React && w.ReactDOM) return Promise.resolve();
     const react = cdnScriptFor(REACT_URL, REACT_SRI);
     const reactDom = cdnScriptFor(REACT_DOM_URL, REACT_DOM_SRI);
-    return Promise.all([
-      loadScript(react.src, react.integrity),
-      loadScript(reactDom.src, reactDom.integrity)
-    ]).then(() => void 0);
+    // Admova : moteur hébergé sur le site (/vendor/), même empreinte de sécurité ; unpkg seulement en secours.
+    const local = (f, cdn) => loadScript("/vendor/" + f, cdn.integrity).catch(() => loadScript(cdn.src, cdn.integrity));
+    return local("react.production.min.js", react).then(() => local("react-dom.production.min.js", reactDom)).then(() => void 0);
   }
   function init() {
     const runtime = createRuntime(document);

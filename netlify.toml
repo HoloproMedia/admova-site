@@ -1,5 +1,13 @@
 [build]
   publish = "."
+  # Récupère React depuis le registre npm pour l'héberger sur le site (/vendor/). En cas d'échec, le site retombe sur unpkg.
+  command = "mkdir -p vendor && for p in react react-dom; do curl -fsSL https://registry.npmjs.org/$p/-/$p-18.3.1.tgz | tar xz -C vendor --strip-components=2 package/umd/$p.production.min.js; done; ls -la vendor || true"
+
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Access-Control-Allow-Origin = "*"
 
 [[headers]]
   for = "/*"

@@ -30,7 +30,7 @@
       if(!en.isIntersecting) return; io.unobserve(en.target); compte(en.target); }); },{threshold:.4}) : null;
     function compte(el){
       var fin=parseFloat(el.getAttribute('data-compte')), suf=el.getAttribute('data-suf')||'', dec=(el.getAttribute('data-compte').split('.')[1]||'').length;
-      if(calme){ el.textContent=fmt(fin,dec)+suf; return; }
+      el.textContent=fmt(fin,dec)+suf; return; // vrais chiffres tout de suite (plus de « 1,0/5 » pendant le décompte)
       var t0=null, d=1600;
       function pas(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/d), e=1-Math.pow(1-k,4); el.textContent=fmt(fin*e,dec)+suf; if(k<1) requestAnimationFrame(pas); }
       requestAnimationFrame(pas);
