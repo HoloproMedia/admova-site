@@ -40,3 +40,4 @@ html.fond-sombre footer img[src*="logo-admova"]{ filter:brightness(0) invert(1);
 section :is([data-card],[data-geoblock],[data-contact],[data-btn],[data-chip]){
   transition:background-color .5s ease .3s, border-color .5s ease .3s, box-shadow .5s ease .3s, color .36s ease var(--texte-delai,.42s), transform .2s; }
 @media (prefers-reduced-motion:reduce){ :root{ --fondu:.01s; --texte-delai:0s; } }
+html.x-sans-fondu, html.x-sans-fondu *{ transition:none !important; } /* premier affichage : couleurs justes tout de suite */

@@ -39,7 +39,7 @@
     var actuel=null, tEtat=0;
     function applique(v){ actuel=v; f.style.setProperty('--sombre', v); calque.style.setProperty('--sombre', v); document.documentElement.classList.toggle('fond-sombre', v===1); }
     function bascule(v){
-      if(actuel===null){ applique(v); return; }
+      if(actuel===null){ var H=document.documentElement; H.classList.add('x-sans-fondu'); applique(v); setTimeout(function(){ H.classList.remove('x-sans-fondu'); }, 60); return; }
       if(v===actuel){ clearTimeout(tEtat); tEtat=0; return; }
       if(!tEtat) tEtat=setTimeout(function(){ tEtat=0; applique(v); }, 120);
     }
